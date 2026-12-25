@@ -1,9 +1,923 @@
 {
-  "updated": "2026-12-25T14:25:45.064717+07:00",
+  "updated": "2026-12-26T02:12:06.035667+07:00",
   "source": "RSS aggregator",
   "retention_days": 7,
-  "count": 1749,
+  "count": 1663,
   "items": [
+    {
+      "id": "eaab1d82caa3",
+      "title": "FOTO: Pelukan Lintas Iman Hangatkan Natal di Dusun Thekelan",
+      "url": "https://www.cnnindonesia.com/nasional/20261225131129-22-1442886/foto-pelukan-lintas-iman-hangatkan-natal-di-dusun-thekelan",
+      "source": "cnnindonesia.com",
+      "summary": "Hangat Natal di Dusun Thekelan dirayakan oleh berbagai umat beragama.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-26T02:00:25+07:00"
+    },
+    {
+      "id": "4fb4d745c95e",
+      "title": "Emiliano Buendia perpanjang kontrak bersama Aston Villa hingga 2029",
+      "url": "https://www.antaranews.com/berita/5937662/emiliano-buendia-perpanjang-kontrak-bersama-aston-villa-hingga-2029",
+      "source": "antaranews.com",
+      "summary": "Klub Liga Inggris Aston Villa secara resmi mengumumkan perpanjangan kontrak gelandang Emiliano Buendia hingga 2029 ...",
+      "topics": [
+        "olahraga"
+      ],
+      "published": "2026-12-26T01:16:44+07:00"
+    },
+    {
+      "id": "22e3e45f1fdf",
+      "title": "Libur Natal dorong pencapaian target kunjungan wisatawan ke Batam",
+      "url": "https://www.antaranews.com/video/5937656/libur-natal-dorong-pencapaian-target-kunjungan-wisatawan-ke-batam",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Momen libur Natal 2026 di Kota Batam, Kepulauan Riau, dapat mendorong pencapaian target kunjungan wisatawan ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-26T00:45:28+07:00"
+    },
+    {
+      "id": "ef890fd7c4d1",
+      "title": "Celtics dan Heat bentrok dalam laga sengit pada Natal 2026",
+      "url": "https://www.antaranews.com/berita/5937659/celtics-dan-heat-bentrok-dalam-laga-sengit-pada-natal-2026",
+      "source": "antaranews.com",
+      "summary": "Boston Celtics dan Miami Heat terlibat bentrok dalam pertandingan sengit pada pertandingan Hari Raya Natal (christmas ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-26T00:43:03+07:00"
+    },
+    {
+      "id": "5b86fa97b9cc",
+      "title": "Permudah aduan masyarakat, Pemko Banda Aceh hadirkan aplikasi Saleum",
+      "url": "https://www.antaranews.com/video/5937650/permudah-aduan-masyarakat-pemko-banda-aceh-hadirkan-aplikasi-saleum",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Pemerintah Kota Banda Aceh menghadirkan aplikasi Saleum sebagai wadah masyarakat untuk menyampaikan pengaduan, ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-26T00:36:27+07:00"
+    },
+    {
+      "id": "ee2175f92bf2",
+      "title": "Mensos gelar doa bersama untuk siswa SR meninggal tenggelam di sungai",
+      "url": "https://www.antaranews.com/berita/5937653/mensos-gelar-doa-bersama-untuk-siswa-sr-meninggal-tenggelam-di-sungai",
+      "source": "antaranews.com",
+      "summary": "Menteri Sosial Saifullah Yusuf berkunjung ke Sekolah Rakyat Terintegrasi 1 (SRT 1) Kabupaten Banyuwangi, Jawa Timur, ...",
+      "topics": [
+        "politik",
+        "teknologi",
+        "sosial"
+      ],
+      "published": "2026-12-26T00:32:58+07:00"
+    },
+    {
+      "id": "6ddf280b2e42",
+      "title": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027",
+      "source": "cnnindonesia.com",
+      "summary": "Korps Marinir TNI Angkatan Laut (TNI AL) tidak lagi menggunakan pakaian dinas lapangan (PDL) motif Malvinas mulai 1 Januari 2027 mendatang.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-26T00:30:36+07:00"
+    },
+    {
+      "id": "7f9af69a8e05",
+      "title": "ASDP Ketapang layani 171 ribu penumpang pada H-7 hingga H-1 Natal",
+      "url": "https://www.antaranews.com/berita/5937647/asdp-ketapang-layani-171-ribu-penumpang-pada-h-7-hingga-h-1-natal",
+      "source": "antaranews.com",
+      "summary": "Gilimanuk (Bali), Jangkar (Situbondo.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-26T00:09:59+07:00"
+    },
+    {
+      "id": "ed559a9a943a",
+      "title": "China komentari ucapan Trump soal tidak veto UU pembatasan ekspor cip",
+      "url": "https://www.antaranews.com/berita/5937644/china-komentari-ucapan-trump-soal-tidak-veto-uu-pembatasan-ekspor-cip",
+      "source": "antaranews.com",
+      "summary": "Kementerian Luar Negeri China meminta agar Amerika Serikat berhenti untuk menjadikan perdagangan termasuk ekspor cip ...",
+      "topics": [
+        "ekonomi",
+        "politik",
+        "internasional"
+      ],
+      "published": "2026-12-25T23:59:40+07:00"
+    },
+    {
+      "id": "9d4b19327d3a",
+      "title": "Bulog Makassar antar bantuan pangan langsung ke rumah lansia",
+      "url": "https://www.antaranews.com/video/5937563/bulog-makassar-antar-bantuan-pangan-langsung-ke-rumah-lansia",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Perum Bulog Kantor Cabang Makassar mengoptimalkan penyaluran bantuan pangan melalui layanan jemput bola dengan ...",
+      "topics": [
+        "olahraga"
+      ],
+      "published": "2026-12-25T23:55:34+07:00"
+    },
+    {
+      "id": "949288fba2ea",
+      "title": "Pengamat nilai publik taruh perhatian terhadap Seskab Teddy",
+      "url": "https://www.antaranews.com/berita/5937638/pengamat-nilai-publik-taruh-perhatian-terhadap-seskab-teddy",
+      "source": "antaranews.com",
+      "summary": "Pengamat komunikasi politik sekaligus pendiri lembaga survei KedaiKOPI Hendri Satrio alias Hensa menilai publik menaruh ...",
+      "topics": [
+        "politik",
+        "teknologi"
+      ],
+      "published": "2026-12-25T23:51:31+07:00"
+    },
+    {
+      "id": "1add0cb87609",
+      "title": "Australia timur dilanda cuaca ekstrem, relawan tangani 1.000 insiden",
+      "url": "https://www.antaranews.com/berita/5937629/australia-timur-dilanda-cuaca-ekstrem-relawan-tangani-1000-insiden",
+      "source": "antaranews.com",
+      "summary": "Negara bagian New South Wales (NSW) di Australia timur&nbsp;dilanda cuaca ekstrem pada Jumat, termasuk hujan lebat dan ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T23:42:30+07:00"
+    },
+    {
+      "id": "971b627e7220",
+      "title": "Jokic dan Nuggets bidik ulangi keajaiban Natal saat hadapi Warriors",
+      "url": "https://www.antaranews.com/berita/5937626/jokic-dan-nuggets-bidik-ulangi-keajaiban-natal-saat-hadapi-warriors",
+      "source": "antaranews.com",
+      "summary": "Denver Nuggets membidik kemenangan saat bertandang ke markas Golden State Warriors pada laga Natal 2026 (christmas day ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T23:35:09+07:00"
+    },
+    {
+      "id": "0ffe5df6b7d7",
+      "title": "Putin teken dekrit wajib militer bagi 286.000 warga Rusia pada 2027",
+      "url": "https://www.antaranews.com/berita/5937623/putin-teken-dekrit-wajib-militer-bagi-286000-warga-rusia-pada-2027",
+      "source": "antaranews.com",
+      "summary": "Presiden Rusia Vladimir Putin telah menandatangani dekrit untuk merekrut 286.000 warga negara Rusia guna menjalani ...",
+      "topics": [
+        "politik"
+      ],
+      "published": "2026-12-25T23:33:37+07:00"
+    },
+    {
+      "id": "09e913717be0",
+      "title": "Polres Tulungagung tingkatkan pengamanan jalur wisata pesisir JLS",
+      "url": "https://www.antaranews.com/berita/5937620/polres-tulungagung-tingkatkan-pengamanan-jalur-wisata-pesisir-jls",
+      "source": "antaranews.com",
+      "summary": "Kepolisian Resor Tulungagung, Jawa Timur, meningkatkan pengamanan di kawasan wisata pesisir selatan dan jalur lintas ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T23:28:51+07:00"
+    },
+    {
+      "id": "4360f30988da",
+      "title": "Salju langka turun saat Australia memasuki musim panas",
+      "url": "https://www.antaranews.com/berita/5937617/salju-langka-turun-saat-australia-memasuki-musim-panas",
+      "source": "antaranews.com",
+      "summary": "Salju turun di pegunungan Australia tenggara pada malam Natal setelah gelombang udara dingin memutus cuaca panas musim ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T23:28:38+07:00"
+    },
+    {
+      "id": "44795b39c700",
+      "title": "Pos Terpadu Gadog Bogor sediakan layanan kesehatan hingga cetak SKCK",
+      "url": "https://www.antaranews.com/video/5937593/pos-terpadu-gadog-bogor-sediakan-layanan-kesehatan-hingga-cetak-skck",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Polres Bogor menyiagakan Pos Terpadu Gadog di jalur wisata Puncak sebagai pusat layanan terpadu bagi ...",
+      "topics": [
+        "teknologi",
+        "sosial"
+      ],
+      "published": "2026-12-25T23:27:47+07:00"
+    },
+    {
+      "id": "1ef0643fd9ee",
+      "title": "Penyeberangan ke Sumatera dari Pelabuhan Ciwandan lengang saat Natal",
+      "url": "https://www.antaranews.com/video/5937587/penyeberangan-ke-sumatera-dari-pelabuhan-ciwandan-lengang-saat-natal",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Pelabuhan Ciwandan, Kota Cilegon, Banten, pada libur Natal, Jumat (25/12), terpantau mulai lengang, aktivitas ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T23:24:01+07:00"
+    },
+    {
+      "id": "fee7a6ff03f5",
+      "title": "KPU Jabar gandeng kampus dan media pulihkan kepercayaan publik",
+      "url": "https://www.antaranews.com/berita/5937614/kpu-jabar-gandeng-kampus-dan-media-pulihkan-kepercayaan-publik",
+      "source": "antaranews.com",
+      "summary": "Komisi Pemilihan Umum (KPU) Jawa Barat menggandeng perguruan tinggi di 27 kabupaten/kota serta media profesional untuk ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T23:15:14+07:00"
+    },
+    {
+      "id": "3b1cda635034",
+      "title": "Kemenham dorong lingkungan inklusif bagi anak disabilitas netra",
+      "url": "https://www.antaranews.com/berita/5937611/kemenham-dorong-lingkungan-inklusif-bagi-anak-disabilitas-netra",
+      "source": "antaranews.com",
+      "summary": "Direktur Jenderal Instrumen dan Penguatan Hak Asasi Manusia Kementerian HAM&nbsp;Thomas Harming Suwarta menekankan ...",
+      "topics": [
+        "politik"
+      ],
+      "published": "2026-12-25T23:12:35+07:00"
+    },
+    {
+      "id": "0a1f95b93db6",
+      "title": "Mendorong peran perempuan dalam ekonomi pesisir Berau",
+      "url": "https://www.antaranews.com/berita/5937608/mendorong-peran-perempuan-dalam-ekonomi-pesisir-berau",
+      "source": "antaranews.com",
+      "summary": "Di Kampung Tabalar Muara dan Pegat Batumbuk, Kabupaten Berau, Kalimantan Timur, perempuan memiliki peran penting dalam ...",
+      "topics": [
+        "ekonomi"
+      ],
+      "published": "2026-12-25T23:09:30+07:00"
+    },
+    {
+      "id": "93b015eeed73",
+      "title": "Warga antusias saksikan Santa Claus terbang di depan Istana Merdeka",
+      "url": "https://www.antaranews.com/berita/5937605/warga-antusias-saksikan-santa-claus-terbang-di-depan-istana-merdeka",
+      "source": "antaranews.com",
+      "summary": "Sejumlah warga mengaku senang dan bangga dapat menyaksikan kemeriahan perayaan Natal di kawasan Taman Pandang, seberang ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T23:07:32+07:00"
+    },
+    {
+      "id": "8bd122c1165e",
+      "title": "Kuba siap hadapi kemungkinan operasi militer AS",
+      "url": "https://www.antaranews.com/berita/5937602/kuba-siap-hadapi-kemungkinan-operasi-militer-as",
+      "source": "antaranews.com",
+      "summary": "Kuba siap mempertahankan diri dari kemungkinan operasi militer Amerika Serikat (AS) di wilayahnya, kata Duta Besar Kuba ...",
+      "topics": [
+        "internasional"
+      ],
+      "published": "2026-12-25T23:02:36+07:00"
+    },
+    {
+      "id": "9e557031c9dc",
+      "title": "Disinformasi! Foto para pemimpin dunia mendukung Gibran untuk Pemilu 2029",
+      "url": "https://www.antaranews.com/berita/5937599/disinformasi-foto-para-pemimpin-dunia-mendukung-gibran-untuk-pemilu-2029",
+      "source": "antaranews.com",
+      "summary": "Jakarta (ANTARA/JACX) &ndash; Sebuah unggahan di&nbsp;Facebook&nbsp;menampilkan foto Wakil Presiden ke-14 RI Gibran ...",
+      "topics": [
+        "politik"
+      ],
+      "published": "2026-12-25T23:01:51+07:00"
+    },
+    {
+      "id": "8e56130bb7f4",
+      "title": "Hoaks! Prabowo beri Bintang Mahaputra kepada Amien Rais dan Habib Rizieq",
+      "url": "https://www.antaranews.com/berita/5937596/hoaks-prabowo-beri-bintang-mahaputra-kepada-amien-rais-dan-habib-rizieq",
+      "source": "antaranews.com",
+      "summary": "Jakarta (ANTARA/JACX) &ndash; Sebuah foto yang diunggah di&nbsp;Facebook&nbsp;menampilkan Presiden Prabowo Subianto ...",
+      "topics": [
+        "politik",
+        "teknologi"
+      ],
+      "published": "2026-12-25T23:01:04+07:00"
+    },
+    {
+      "id": "852240a9bb1d",
+      "title": "Polres Terapkan One Way Menuju Anyer-Cinangka Selama Libur Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261225165410-20-1442946/polres-terapkan-one-way-menuju-anyer-cinangka-selama-libur-nataru",
+      "source": "cnnindonesia.com",
+      "summary": "Libur Natal 2026, arus kendaraan menuju Anyer-Carita meningkat. Jalur wisata terpantau lancar, namun antrean di Pelabuhan Ciwandan terjadi.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T23:00:01+07:00"
+    },
+    {
+      "id": "b2a5972c64d6",
+      "title": "Paus Leo serukan kepedulian terhadap korban konflik dalam pesan Natal",
+      "url": "https://www.antaranews.com/berita/5937590/paus-leo-serukan-kepedulian-terhadap-korban-konflik-dalam-pesan-natal",
+      "source": "antaranews.com",
+      "summary": "Paus Leo XIV menyerukan kepada umat manusia untuk menghilangkan sikap acuh tak acuh, memahami betapa bernilainya hidup ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T22:53:48+07:00"
+    },
+    {
+      "id": "058a7eb4a65e",
+      "title": "Hoaks! Artikel Anies Baswedan penuhi panggilan Polda Metro Jaya karena terseret kasus penyadapan Prabowo",
+      "url": "https://www.antaranews.com/berita/5937584/hoaks-artikel-anies-baswedan-penuhi-panggilan-polda-metro-jaya-karena-terseret-kasus-penyadapan-prabowo",
+      "source": "antaranews.com",
+      "summary": "Jakarta (ANTARA/JACX) &ndash; Sebuah unggahan di&nbsp;TikTok&nbsp;menampilkan foto mantan Gubernur DKI Jakarta Anies ...",
+      "topics": [
+        "politik",
+        "teknologi"
+      ],
+      "published": "2026-12-25T22:48:03+07:00"
+    },
+    {
+      "id": "5b19eba45783",
+      "title": "Pemprov berikan kompensasi 1.477 sopir dan pemilik angkutan di Cianjur",
+      "url": "https://www.antaranews.com/berita/5937581/pemprov-berikan-kompensasi-1477-sopir-dan-pemilik-angkutan-di-cianjur",
+      "source": "antaranews.com",
+      "summary": "Pemerintah Provinsi Jawa Barat, melalui Dinas Perhubungan (Dishub) Kabupaten Cianjur, memberikan kompensasi untuk 1.447 ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:46:26+07:00"
+    },
+    {
+      "id": "285d5e242c90",
+      "title": "BPBD: Evakuasi kendaraan tertimbun longsor di Mandeh belum dilakukan",
+      "url": "https://www.antaranews.com/berita/5937578/bpbd-evakuasi-kendaraan-tertimbun-longsor-di-mandeh-belum-dilakukan",
+      "source": "antaranews.com",
+      "summary": "Badan Penanggulangan Bencana Daerah (BPBD) Pesisir Selatan, Sumatera Barat (Sumbar), menyatakan proses evakuasi ...",
+      "topics": [
+        "sosial"
+      ],
+      "published": "2026-12-25T22:44:42+07:00"
+    },
+    {
+      "id": "37e74ae445cd",
+      "title": "LeBron James ukir rekor 21 penampilan pada laga Natal 2026 NBA",
+      "url": "https://www.antaranews.com/berita/5937575/lebron-james-ukir-rekor-21-penampilan-pada-laga-natal-2026-nba",
+      "source": "antaranews.com",
+      "summary": "Megabintang Philadelphia 76ers LeBron James akan mengukir rekor penampilan ke-21 dalam pertandingan Hari Natal NBA ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:44:31+07:00"
+    },
+    {
+      "id": "fbff0e9d13df",
+      "title": "KWI-PGI ajak jemaat rayakan Natal dengan sederhana",
+      "url": "https://www.antaranews.com/berita/5937572/kwi-pgi-ajak-jemaat-rayakan-natal-dengan-sederhana",
+      "source": "antaranews.com",
+      "summary": "Konferensi Waligereja Indonesia (KWI) dan Persekutuan Gereja-gereja di Indonesia (PGI) mengajak jemaat merayakan Natal ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:38:40+07:00"
+    },
+    {
+      "id": "c1c480fcfd66",
+      "title": "BPBD Pessel: Puluhan kendaraan tertimbun longsor di kawasan Mandeh",
+      "url": "https://www.antaranews.com/berita/5937569/bpbd-pessel-puluhan-kendaraan-tertimbun-longsor-di-kawasan-mandeh",
+      "source": "antaranews.com",
+      "summary": "Badan Penanggulangan Bencana Daerah (BPBD) Pesisir Selatan (Pessel), Sumatera Barat (Sumbar), menyebutkan puluhan ...",
+      "topics": [
+        "sosial"
+      ],
+      "published": "2026-12-25T22:36:45+07:00"
+    },
+    {
+      "id": "0c324848e908",
+      "title": "Santa Claus terbang meriahkan Hari Natal di depan Istana Merdeka",
+      "url": "https://www.antaranews.com/berita/5937566/santa-claus-terbang-meriahkan-hari-natal-di-depan-istana-merdeka",
+      "source": "antaranews.com",
+      "summary": "Santa Claus berbentuk animasi terbang melayang-layang mengitari sekitar pohon Natal raksasa yang ada di area Taman ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:34:40+07:00"
+    },
+    {
+      "id": "4fe327653bf9",
+      "title": "Volume kendaraan yang lintasi Tol Cipali turun 13,9 persen pada Natal",
+      "url": "https://www.antaranews.com/berita/5937560/volume-kendaraan-yang-lintasi-tol-cipali-turun-139-persen-pada-natal",
+      "source": "antaranews.com",
+      "summary": "Arus lalu lintas di ruas Tol Cikopo-Palimanan (Cipali) terpantau lancar pada hari&nbsp;Natal sepanjang Jumat pagi ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:31:34+07:00"
+    },
+    {
+      "id": "7875684bc558",
+      "title": "PBNU perkuat tradisi dan kemandirian organisasi pada Harlah Ke-104 NU",
+      "url": "https://www.antaranews.com/berita/5937557/pbnu-perkuat-tradisi-dan-kemandirian-organisasi-pada-harlah-ke-104-nu",
+      "source": "antaranews.com",
+      "summary": "Pengurus Besar Nahdlatul Ulama (PBNU) memperkuat komitmen menjaga tradisi keislaman dan membangun kemandirian ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:27:58+07:00"
+    },
+    {
+      "id": "2783c501db3b",
+      "title": "Pemerintah setujui usulan perluasan KEK Galang Batang",
+      "url": "https://www.antaranews.com/berita/5937554/pemerintah-setujui-usulan-perluasan-kek-galang-batang",
+      "source": "antaranews.com",
+      "summary": "Dewan Nasional Kawasan Ekonomi Khusus (KEK) menyetujui usulan perluasan KEK Galang Batang di Kabupaten Bintan, Provinsi ...",
+      "topics": [
+        "ekonomi"
+      ],
+      "published": "2026-12-25T22:24:03+07:00"
+    },
+    {
+      "id": "18c23b053b16",
+      "title": "Ribuan wisawatan masuk ke Kepulauan Seribu lewat empat dermaga",
+      "url": "https://www.antaranews.com/berita/5937551/ribuan-wisawatan-masuk-ke-kepulauan-seribu-lewat-empat-dermaga",
+      "source": "antaranews.com",
+      "summary": "Sebanyak 3.058 wisatawan mancanegara dan nusantara yang mengunjungi wilayah Kabupaten Administrasi Kepulauan Seribu ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:20:00+07:00"
+    },
+    {
+      "id": "0c9b8149e61d",
+      "title": "Polisi catat 60.000 kendaraan lintasi Puncak pada libur Natal 2026",
+      "url": "https://www.antaranews.com/video/5937545/polisi-catat-60000-kendaraan-lintasi-puncak-pada-libur-natal-2026",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Kepolisian Resor Bogor mencatat 60.000 kendaraan melintasi jalur wisata Puncak, Kabupaten Bogor, Jawa Barat, ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:19:18+07:00"
+    },
+    {
+      "id": "a2ef62bdc17e",
+      "title": "ARMY Bomb raksasa dihadirkan untuk sambut konser BTS di Jakarta",
+      "url": "https://www.antaranews.com/berita/5937548/army-bomb-raksasa-dihadirkan-untuk-sambut-konser-bts-di-jakarta",
+      "source": "antaranews.com",
+      "summary": "Instalasi berbentuk replika ARMY BOMB&nbsp;--lightstick resmi grup BTS-- berukuran raksasa dengan ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:17:00+07:00"
+    },
+    {
+      "id": "565068af8f5b",
+      "title": "KAI Commuter Bandung proyeksi 1,23 juta pengguna saat Nataru",
+      "url": "https://www.antaranews.com/video/5937539/kai-commuter-bandung-proyeksi-123-juta-pengguna-saat-nataru",
+      "source": "antaranews.com",
+      "summary": "ANTARA - KAI Commuter Wilayah 2 Bandung memproyeksikan jumlah pengguna jasa kereta api selama masa angkutan Natal 2026 ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T22:17:00+07:00"
+    },
+    {
+      "id": "57583a1b6f8e",
+      "title": "BPDP setujui pembebasan pungutan ekspor sawit ke Uni Eropa",
+      "url": "https://www.antaranews.com/berita/5937542/bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa",
+      "source": "antaranews.com",
+      "summary": "Komite Pengarah Badan Pengelola Dana Perkebunan (BPDP) menyetujui pembebasan tarif pungutan ekspor (PE) produk kelapa ...",
+      "topics": [
+        "ekonomi",
+        "internasional"
+      ],
+      "published": "2026-12-25T22:16:11+07:00"
+    },
+    {
+      "id": "91a44a046943",
+      "title": "Sinterklas terbang berbasis drone jadi daya tarik dekorasi Natal di Istana Merdeka",
+      "url": "https://www.antaranews.com/foto/5937536/sinterklas-terbang-berbasis-drone-jadi-daya-tarik-dekorasi-natal-di-istana-merdeka",
+      "source": "antaranews.com",
+      "summary": "Warga menyaksikan atraksi sinterklas terbang yang terbentuk dari rangkaian drone di dekat dekorasi pohon Natal raksasa ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T22:01:40+07:00"
+    },
+    {
+      "id": "88e8d5a2c6f4",
+      "title": "Jumlah penumpang kapal ke Sabang tembus 31 ribu saat libur nataru",
+      "url": "https://www.antaranews.com/video/5937527/jumlah-penumpang-kapal-ke-sabang-tembus-31-ribu-saat-libur-nataru",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Jumlah penumpang kapal penyeberangan dari dan menuju Kota Sabang melalui Pelabuhan Ulee Lheue, Banda Aceh, ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T22:00:58+07:00"
+    },
+    {
+      "id": "ab42393558fb",
+      "title": "Remaja Tewas Disiram Air Keras di Tangerang, Pelaku Nyamar Ojol",
+      "url": "https://www.cnnindonesia.com/nasional/20261225212557-12-1443012/remaja-tewas-disiram-air-keras-di-tangerang-pelaku-nyamar-ojol",
+      "source": "cnnindonesia.com",
+      "summary": "Seorang remaja perempuan berusia 17 tahun tewas setelah disiram cairan diduga air keras. Pelaku menyamar sebagai pengemudi ojek online.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T22:00:15+07:00"
+    },
+    {
+      "id": "f64e991c884b",
+      "title": "Masyarakat ramaikan kawasan Istana saksikan pohon natal 17 meter",
+      "url": "https://www.antaranews.com/video/5937521/masyarakat-ramaikan-kawasan-istana-saksikan-pohon-natal-17-meter",
+      "source": "antaranews.com",
+      "summary": "ANTARA - Kawasan Istana Kepresidenan, Jakarta pada Jumat malam (25/12), diramaikan oleh warga yang sengaja&nbsp;datang ...",
+      "topics": [
+        "politik",
+        "teknologi"
+      ],
+      "published": "2026-12-25T21:58:07+07:00"
+    },
+    {
+      "id": "f180e2fc93c2",
+      "title": "23–24 Desember Jadi Puncak Keberangkatan Nataru, KAI Daop 8 Surabaya Layani 49 Ribu Pelanggan",
+      "url": "https://www.antaranews.com/berita/5937533/23-24-desember-jadi-puncak-keberangkatan-nataru-kai-daop-8-surabaya-layani-49-ribu-pelanggan",
+      "source": "antaranews.com",
+      "summary": "Mobilitas masyarakat menggunakan kereta api selama masa libur Natal 2026 dan Tahun Baru 2027 (Nataru) terpantau ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T21:51:42+07:00"
+    },
+    {
+      "id": "4c2541d212f3",
+      "title": "Tari kecak meriahkan libur Nataru di TMII",
+      "url": "https://www.antaranews.com/foto/5937530/tari-kecak-meriahkan-libur-nataru-di-tmii",
+      "source": "antaranews.com",
+      "summary": "Sejumlah penari menampilkan pertunjukan Tari Kecak di Taman Mini Indonesia Indah (TMII), Jakarta, Jumat (25/12/2026). ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T21:51:01+07:00"
+    },
+    {
+      "id": "f34720d6b8d9",
+      "title": "Kaspersky luncurkan alat penilaian risiko siber gratis buat perusahaan",
+      "url": "https://www.antaranews.com/berita/5937524/kaspersky-luncurkan-alat-penilaian-risiko-siber-gratis-buat-perusahaan",
+      "source": "antaranews.com",
+      "summary": "Perusahaan keamanan siber asal Rusia, Kaspersky, meluncurkan alat penilaian risiko gratis untuk membantu perusahaan ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T21:48:46+07:00"
+    },
+    {
+      "id": "8c27cf584e2c",
+      "title": "Stasiun Jember tampil baru, karakter heritage tetap dipertahankan",
+      "url": "https://www.antaranews.com/video/5937515/stasiun-jember-tampil-baru-karakter-heritage-tetap-dipertahankan",
+      "source": "antaranews.com",
+      "summary": "ANTARA - PT Kereta Api Indonesia (KAI) meresmikan hasil revitalisasi Stasiun Jember, Jawa Timur, Jumat (25/12), dengan ...",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T21:47:43+07:00"
+    },
+    {
+      "id": "81eae5afa930",
+      "title": "Sinterklas bawah laut hibur pengunjung Aquarium Indonesia Pangandaran",
+      "url": "https://www.antaranews.com/foto/5937518/sinterklas-bawah-laut-hibur-pengunjung-aquarium-indonesia-pangandaran",
+      "source": "antaranews.com",
+      "summary": "Penyelam berkostum Sinterklas menampilkan pertunjukan cerita akhir tahun di dalam Aquarium Indonesia Pangandaran, ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T21:43:09+07:00"
+    },
+    {
+      "id": "199f68942295",
+      "title": "Jasa Marga Siapkan Diskon Tarif Tol 30 Persen Saat Arus Balik Natal",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261225160535-92-1442939/jasa-marga-siapkan-diskon-tarif-tol-30-persen-saat-arus-balik-natal",
+      "source": "cnnindonesia.com/ekonomi",
+      "summary": "Jasa Marga memberikan diskon tarif tol hingga 30 persen di sembilan ruas jalan untuk mengurai kepadatan arus balik Natal 2026.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T21:40:26+07:00"
+    },
+    {
+      "id": "2271eb87d287",
+      "title": "Pertunjukan Tari Kecak hibur pengunjung TMII pada hari raya Natal",
+      "url": "https://www.antaranews.com/berita/5937512/pertunjukan-tari-kecak-hibur-pengunjung-tmii-pada-hari-raya-natal",
+      "source": "antaranews.com",
+      "summary": "Pertunjukan Tari Kecak yang melibatkan setidaknya 55 penari dari&nbsp;Sanggar Seni Kecak Pregina Agung menghibur ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T21:27:23+07:00"
+    },
+    {
+      "id": "c87a67700be4",
+      "title": "Alpine luncurkan tim pada 17 Februari 2027",
+      "url": "https://www.antaranews.com/berita/5937509/alpine-luncurkan-tim-pada-17-februari-2027",
+      "source": "antaranews.com",
+      "summary": "Tim Alpine Formula 1 menjadwalkan peluncuran tim untuk musim 2027 pada 17 Februari 2027 di Milan, Italia.\n\nAcara ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T21:26:16+07:00"
+    },
+    {
+      "id": "cb5db38cb372",
+      "title": "Israel kaji pembangunan 1.047 unit permukiman ilegal di Tepi Barat",
+      "url": "https://www.antaranews.com/berita/5937506/israel-kaji-pembangunan-1047-unit-permukiman-ilegal-di-tepi-barat",
+      "source": "antaranews.com",
+      "summary": "Otoritas perencanaan Israel dijadwalkan meninjau rencana pembangunan 1.047 unit rumah permukiman dan 30 rumah mobil di ...",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T21:15:55+07:00"
+    },
+    {
+      "id": "17b72b074560",
+      "title": "Menhan Salat Jumat dan Hadiri Natal di Papua, Singgung Toleransi",
+      "url": "https://www.cnnindonesia.com/nasional/20261225205150-12-1443007/menhan-salat-jumat-dan-hadiri-natal-di-papua-singgung-toleransi",
+      "source": "cnnindonesia.com",
+      "summary": "Menhan Sjafrie Sjamsoeddin menghadiri perayaan Natal bersama keluarga besar TNI, Polri, pemda, dan warga Papua Barat di Kodam XVIII/Kasuari, Manokwari.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T21:05:51+07:00"
+    },
+    {
+      "id": "3e4e6b3bb6a8",
+      "title": "Duduk Perkara S-400 Disebut Akan Dikirim Turki ke RI, Dibantah Kemhan",
+      "url": "https://www.cnnindonesia.com/nasional/20261225192229-20-1442989/duduk-perkara-s-400-disebut-akan-dikirim-turki-ke-ri-dibantah-kemhan",
+      "source": "cnnindonesia.com",
+      "summary": "Turki disebut akan kirim sistem rudal S-400 ke Indonesia dalam waktu dekat, namun Kementerian Pertahanan RI membantahnya. Apa penjelasan Kemenhan RI?",
+      "topics": [
+        "politik"
+      ],
+      "published": "2026-12-25T20:55:14+07:00"
+    },
+    {
+      "id": "ab7005888cfc",
+      "title": "Mobil-Motor Dilarang Masuk GBK saat Konser BTS, Ada 19 Kantong Parkir",
+      "url": "https://www.cnnindonesia.com/nasional/20261225200450-20-1442999/mobil-motor-dilarang-masuk-gbk-saat-konser-bts-ada-19-kantong-parkir",
+      "source": "cnnindonesia.com",
+      "summary": "Sebanyak 19 kantong parkir disiapkan bagi para penonton konser BTS World Tour 'ARIRANG' yang digelar di Stadion Utama Gelora Bung Karno (GBK).",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T20:45:17+07:00"
+    },
+    {
+      "id": "ef737fad03f7",
+      "title": "Kecelakaan Beruntun 4 Mobil di Tol MBZ Arah Cikampek",
+      "url": "https://www.cnnindonesia.com/nasional/20261225202957-20-1443001/kecelakaan-beruntun-4-mobil-di-tol-mbz-arah-cikampek",
+      "source": "cnnindonesia.com",
+      "summary": "Kecelakaan beruntun melibatkan empat mobil terjadi di Tol MBZ arah Cikampek pada Jumat siang. Tak ada korban jiwa, namun sempat menyebabkan kemacetan.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T20:38:45+07:00"
+    },
+    {
+      "id": "2d3a35279e92",
+      "title": "Polisi Antisipasi Getok Parkir di Lembang Saat Momen Libur Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261225195502-20-1442994/polisi-antisipasi-getok-parkir-di-lembang-saat-momen-libur-nataru",
+      "source": "cnnindonesia.com",
+      "summary": "Selain bakal antisipasi aksi getok parkir, polisi terapkan rekayasa lalu lintas one way di Lembang untuk mengatasi kepadatan kendaraan saat libur Natal 2026.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T20:30:06+07:00"
+    },
+    {
+      "id": "40be73603cf3",
+      "title": "Hampir 150 Ribu Kendaraan Masuk Jakarta, Diduga Dipicu Konser BTS",
+      "url": "https://www.cnnindonesia.com/nasional/20261225201057-20-1443000/hampir-150-ribu-kendaraan-masuk-jakarta-diduga-dipicu-konser-bts",
+      "source": "cnnindonesia.com",
+      "summary": "Tiga hari konser BTS di GBK pada 26, 27, 29 Desember 2026 diduga turut memicu masuknya 149.822 kendaraan ke Jakarta pada momen mudik nataru.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T20:28:33+07:00"
+    },
+    {
+      "id": "39d68391885b",
+      "title": "Kardinal Suharyo: Pendekatan Militeristik Tak Pernah Berhasil di Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261225194521-20-1442993/kardinal-suharyo-pendekatan-militeristik-tak-pernah-berhasil-di-papua",
+      "source": "cnnindonesia.com",
+      "summary": "Dalam konferensi pers Hari Natal 2026, Uskup Agung Jakarta, Kardinal Suharyo, menyatakan endekatan militeristik tidak efektif untuk menyelesaikan masalah Papua.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T20:20:23+07:00"
+    },
+    {
+      "id": "420b9042c883",
+      "title": "Polda Metro Kerahkan 2.756 Personel Amankan Konser BTS di GBK",
+      "url": "https://www.cnnindonesia.com/nasional/20261225191908-12-1442988/polda-metro-kerahkan-2756-personel-amankan-konser-bts-di-gbk",
+      "source": "cnnindonesia.com",
+      "summary": "Polda Metro Jaya mengerahkan 2.756 personel untuk mengamankan jalannya konser BTS World Tour 'ARIRANG' yang digelar di Stadion Utama Gelora Bung Karno (GBK).",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T20:04:03+07:00"
+    },
+    {
+      "id": "46f211b1cfc3",
+      "title": "Deret Napi Sukamiskin Remisi Natal: Mario Dandy, Rafael Alun, Plate",
+      "url": "https://www.cnnindonesia.com/nasional/20261225181155-12-1442983/deret-napi-sukamiskin-remisi-natal-mario-dandy-rafael-alun-plate",
+      "source": "cnnindonesia.com",
+      "summary": "Sebanyak 47 narapidana di Lapas Sukamiskin menerima remisi khusus Natal 2026, termasuk Noel Ebenezer, Johnny G Plate, dan Mario Dandy serta ayahnya.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T19:50:13+07:00"
+    },
+    {
+      "id": "9792af2dcf44",
+      "title": "Kemhan Bantah RI Akan Terima Sistem Rudal S-400 dari Turki",
+      "url": "https://www.cnnindonesia.com/nasional/20261225194351-12-1442992/kemhan-bantah-ri-akan-terima-sistem-rudal-s-400-dari-turki",
+      "source": "cnnindonesia.com",
+      "summary": "Kementerian Pertahanan RI membantah informasi yang menyebut Turki akan mulai mengirim sistem rudal produksi Rusia, S-400, ke Indonesia dalam waktu dekat.",
+      "topics": [
+        "politik",
+        "teknologi"
+      ],
+      "published": "2026-12-25T19:45:40+07:00"
+    },
+    {
+      "id": "6908c582212a",
+      "title": "Kemenkes Catat 103 Suspek MERS di 2026, Tak Ada Kasus Terkonfirmasi",
+      "url": "https://www.cnnindonesia.com/nasional/20261225175402-20-1442964/kemenkes-catat-103-suspek-mers-di-2026-tak-ada-kasus-terkonfirmasi",
+      "source": "cnnindonesia.com",
+      "summary": "Kementerian Kesehatan mencatat sebanyak 103 kasus suspek virus Middle East Respiratory Syndrome (MERS-CoV) di Indonesia sepanjang 2026.",
+      "topics": [
+        "politik",
+        "sosial"
+      ],
+      "published": "2026-12-25T19:20:00+07:00"
+    },
+    {
+      "id": "d36372140d88",
+      "title": "Jalur Wisata Anyer Mulai Ramai Libur Pertama Natal 2026",
+      "url": "https://www.cnnindonesia.com/nasional/20261225175452-20-1442969/jalur-wisata-anyer-mulai-ramai-libur-pertama-natal-2026",
+      "source": "cnnindonesia.com",
+      "summary": "Arus kendaraan menuju wisata Anyer mulai meningkat. Jalur terpantau lancar, namun antrean terjadi di Pelabuhan Ciwandan penghubung Jawa-Sumatra.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T19:10:41+07:00"
+    },
+    {
+      "id": "bd9bc949efc5",
+      "title": "Libur Natal, Polisi Terapkan One Way di Kawasan Wisata Lembang",
+      "url": "https://www.cnnindonesia.com/nasional/20261225173642-20-1442961/libur-natal-polisi-terapkan-one-way-di-kawasan-wisata-lembang",
+      "source": "cnnindonesia.com",
+      "summary": "Peningkatan kendaraan mulai terlihat setelah waktu salat Jumat, terutama kendaraan wisatawan dari luar daerah yang menuju sejumlah destinasi wisata di Lembang.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T18:50:00+07:00"
+    },
+    {
+      "id": "1e84f1e1daa5",
+      "title": "Pemilik Pohon Ganja di Kota Baru Parahyangan Mengaku Buat Kesehatan",
+      "url": "https://www.cnnindonesia.com/nasional/20261225155927-12-1442937/pemilik-pohon-ganja-di-kota-baru-parahyangan-mengaku-buat-kesehatan",
+      "source": "cnnindonesia.com",
+      "summary": "Polisi menangkap pemilik 29 pohon ganja di kompleks Kota Baru Parahyangan, Bandung Barat. Pelaku mengaku menanamnya demi kesehatan, untuk mencegah penyakit.",
+      "topics": [
+        "sosial"
+      ],
+      "published": "2026-12-25T17:55:11+07:00"
+    },
+    {
+      "id": "4a22fba4136a",
+      "title": "Belum Setahun Dipenjara, Noel Dapat Remisi Natal",
+      "url": "https://www.cnnindonesia.com/nasional/20261225152915-12-1442932/belum-setahun-dipenjara-noel-dapat-remisi-natal",
+      "source": "cnnindonesia.com",
+      "summary": "Eks Wamenaker Noel Ebenezer sebelumnya dieksekusi ke Lapas Sukamiskin pada 24 Juni 2026 setelah putusannya dalam kasus pemerasan dan suap sertifikasi K3 inkrah.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T17:32:22+07:00"
+    },
+    {
+      "id": "08e08a9b97c8",
+      "title": "Kemhan Lepas 25 Nakes TNI ke Floating Hospital UEA untuk Misi di Gaza",
+      "url": "https://www.cnnindonesia.com/nasional/20261225151846-20-1442922/kemhan-lepas-25-nakes-tni-ke-floating-hospital-uea-untuk-misi-di-gaza",
+      "source": "cnnindonesia.com",
+      "summary": "Kemnhan RI memberangkatkan Satuan Tugas Tenaga Kesehatan (Satgas Nakes) Gaza Palestina Patriot Husada VIII untuk menjalankan misi kemanusiaan selama 4 bulan.",
+      "topics": [
+        "sosial"
+      ],
+      "published": "2026-12-25T17:10:00+07:00"
+    },
+    {
+      "id": "847777c067d5",
+      "title": "Nataru, Kereta Terakhir LRT Jabodebek Tiba hingga Pukul 02.13 WIB",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261225164845-92-1442945/nataru-kereta-terakhir-lrt-jabodebek-tiba-hingga-pukul-0213-wib",
+      "source": "cnnindonesia.com/ekonomi",
+      "summary": "LRT Jabodebek memperpanjang jam operasional perjalanan selama periode libur Natal 2026 dan Tahun Baru 2027 pada 26, 27, 29, dan 31 Desember 2026.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T17:01:39+07:00"
+    },
+    {
+      "id": "d9bbd070a6b1",
+      "title": "Protes Banjir Sepekan Tak Surut, Warga Sidoarjo Mancing Lele di Jalan",
+      "url": "https://www.cnnindonesia.com/nasional/20261225145020-20-1442916/protes-banjir-sepekan-tak-surut-warga-sidoarjo-mancing-lele-di-jalan",
+      "source": "cnnindonesia.com",
+      "summary": "Warga Bungurasih Timur, Sidoarjo, protes banjir dengan memancing di jalan. Mereka berharap solusi dari pemerintah untuk mengatasi genangan yang berkepanjangan.",
+      "topics": [
+        "sosial"
+      ],
+      "published": "2026-12-25T16:50:38+07:00"
+    },
+    {
+      "id": "159cc797cfa5",
+      "title": "Sembilan Moge Harley 'Bodong' Lagi Touring di Bali Diamankan Polisi",
+      "url": "https://www.cnnindonesia.com/nasional/20261225141408-12-1442905/sembilan-moge-harley-bodong-lagi-touring-di-bali-diamankan-polisi",
+      "source": "cnnindonesia.com",
+      "summary": "Sembilan moge merek Harley Davidson yang lagi dikendarai ikut touring di Bali diamankan polisi karena bodong alias tak dilengkapi surat-surat kendaraan.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T16:40:14+07:00"
+    },
+    {
+      "id": "a2f0bb1727a1",
+      "title": "WNI Calo Cium Hajar Aswad Ditangkap, Bakal Masuk Blacklist Kemenhaj",
+      "url": "https://www.cnnindonesia.com/nasional/20261225161005-20-1442940/wni-calo-cium-hajar-aswad-ditangkap-bakal-masuk-blacklist-kemenhaj",
+      "source": "cnnindonesia.com",
+      "summary": "Wamen Haji dan Umrah Dahnil Anzar menyebut WNI yang menawarkan praktik percaloan jasa mencium Hajar Aswad di Masjidil Haram, Arab Saudi, sudah ditangkap.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T16:20:23+07:00"
+    },
+    {
+      "id": "976f700f7ee2",
+      "title": "Waspadai Macet di Anyer, Polda Banten Siapkan Skema <i>One Way</i>",
+      "url": "https://www.cnnindonesia.com/nasional/20261225151411-20-1442920/waspadai-macet-di-anyer-polda-banten-siapkan-skema-one-way",
+      "source": "cnnindonesia.com",
+      "summary": "Polda Banten terapkan skema one way di Anyer untuk antisipasi kemacetan saat liburan. Keamanan dan pengawasan pungli juga diperkuat di kawasan wisata.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T16:20:11+07:00"
+    },
+    {
+      "id": "0ac8bb8817cd",
+      "title": "Pantauan Udara Arus Mudik Nataru di Hari Natal",
+      "url": "https://www.cnnindonesia.com/nasional/20261225135048-24-1442895/pantauan-udara-arus-mudik-nataru-di-hari-natal",
+      "source": "cnnindonesia.com",
+      "summary": "Contraflow tidak lagi diberlakukan di Tol Jakarta-Cikampek pada Jumat (25/12).",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T16:00:50+07:00"
+    },
+    {
+      "id": "beede4597f3f",
+      "title": "1,22 Juta Kendaraan Tinggalkan Jakarta hingga H-1 Natal",
+      "url": "https://www.cnnindonesia.com/nasional/20261225153147-20-1442933/122-juta-kendaraan-tinggalkan-jakarta-hingga-h-1-natal",
+      "source": "cnnindonesia.com",
+      "summary": "PT Jasa Marga (Persero) Tbk mencatat 1.229.252 kendaraan keluar Jakarta melalui jalan tol pada periode H-7 sampai H-1 Natal 2026.",
+      "topics": [
+        "teknologi"
+      ],
+      "published": "2026-12-25T15:53:22+07:00"
+    },
+    {
+      "id": "049d674426f4",
+      "title": "Natal Katedral Makassar, Umat Diajak Jadi Terang di Tengah Kegelapan",
+      "url": "https://www.cnnindonesia.com/nasional/20261225140347-20-1442901/natal-katedral-makassar-umat-diajak-jadi-terang-di-tengah-kegelapan",
+      "source": "cnnindonesia.com",
+      "summary": "Perayaan Natal di Gereja Katedral Makassar berlangsung khidmat dengan tema \"Membawa Terang dalam Kegelapan\". Kapolda memastikan keamanan ibadah.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T15:40:48+07:00"
+    },
+    {
+      "id": "5a074cd3c18c",
+      "title": "Yusril hingga Wawali Batam Minta Polisi Selidik Permohonan Suntik Mati",
+      "url": "https://www.cnnindonesia.com/nasional/20261225124223-12-1442877/yusril-hingga-wawali-batam-minta-polisi-selidik-permohonan-suntik-mati",
+      "source": "cnnindonesia.com",
+      "summary": "PN Batam membenarkan permohonan euthanasia oleh tiga warga, meski polisi membantah. Wakil Walikota Batam menyesalkan dugaan manipulasi oleh pengacara.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T14:50:12+07:00"
+    },
+    {
+      "id": "4ed363578c7c",
+      "title": "Khotbah Natal Kardinal Suharyo Singgung Berita Bohong hingga Kekuasaan",
+      "url": "https://www.cnnindonesia.com/nasional/20261225143200-20-1442912/khotbah-natal-kardinal-suharyo-singgung-berita-bohong-hingga-kekuasaan",
+      "source": "cnnindonesia.com",
+      "summary": "Uskup Agung Jakarta, Kardinal Suharyo, menyoroti bahaya kebohongan dan ambisi kekuasaan dalam khotbah Natal, mengajak umat untuk menjaga martabat dan akhlak.",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T14:45:00+07:00"
+    },
+    {
+      "id": "58d529aebef4",
+      "title": "FOTO: Kendaraan Menyemut di Jalur Puncak Bogor Saat Libur Natal",
+      "url": "https://www.cnnindonesia.com/nasional/20261225125127-22-1442878/foto-kendaraan-menyemut-di-jalur-puncak-bogor-saat-libur-natal",
+      "source": "cnnindonesia.com",
+      "summary": "Kendaraan memadati jalur wisata Puncak di kawasan Gadog, Kabupaten Bogor, Jawa Barat, saat libur perayaan Natal, Jumat (25/12).",
+      "topics": [
+        "umum"
+      ],
+      "published": "2026-12-25T14:30:20+07:00"
+    },
     {
       "id": "d0a4d86df796",
       "title": "Panduan perjalanan jauh dengan mobil listrik saat libur akhir tahun",
@@ -17924,1922 +18838,6 @@
         "teknologi"
       ],
       "published": "2026-12-19T02:30:07+07:00"
-    },
-    {
-      "id": "a60fc872d18e",
-      "title": "Wali Kota Larang Perayaan Tahun Baru di Pantai Losari Makassar",
-      "url": "https://www.cnnindonesia.com/nasional/20261218185907-20-1440649/wali-kota-larang-perayaan-tahun-baru-di-pantai-losari-makassar",
-      "source": "cnnindonesia.com",
-      "summary": "Wali Kota Makassar, Munafri Arifuddin, larang perayaan Tahun Baru di Pantai Losari untuk menjaga ketenangan masyarakat dan pasien rumah sakit.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T02:00:24+07:00"
-    },
-    {
-      "id": "b363339208b9",
-      "title": "Di balik tiga gelar dunia MLBB putri, ada kuliah dan keluarga",
-      "url": "https://www.antaranews.com/berita/5928362/di-balik-tiga-gelar-dunia-mlbb-putri-ada-kuliah-dan-keluarga",
-      "source": "antaranews.com",
-      "summary": "Para atlet tim nasional Mobile Legends: Bang Bang (MLBB) putri Indonesia mengungkapkan berbagai pengorbanan demi meraih ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T01:55:58+07:00"
-    },
-    {
-      "id": "87a027269060",
-      "title": "Barantin cek komoditas hewan dan tumbuhan di Padang Bai Bali",
-      "url": "https://www.antaranews.com/video/5928347/barantin-cek-komoditas-hewan-dan-tumbuhan-di-padang-bai-bali",
-      "source": "antaranews.com",
-      "summary": "ANTARA - &lrm;Balai Besar Karantina Bali menggelar Operasi Patuh dan Patroli bersama di Pelabuhan Padang Bai, Kabupaten ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T01:51:46+07:00"
-    },
-    {
-      "id": "96804a2dd27d",
-      "title": "Tak menang di Anfield sejak 2011, Tottenham siap tampil berani",
-      "url": "https://www.antaranews.com/berita/5928359/tak-menang-di-anfield-sejak-2011-tottenham-siap-tampil-berani",
-      "source": "antaranews.com",
-      "summary": "Pelatih Tottenham Hotspur Roberto De Zerbi menegaskan timnya siap tampil berani demi meraih kemenangan atas Liverpool ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T01:48:10+07:00"
-    },
-    {
-      "id": "2331c7d299cb",
-      "title": "Pemerintah beri insentif tarif Rp0 angkutan barang via Celukan Bawang",
-      "url": "https://www.antaranews.com/berita/5928356/pemerintah-beri-insentif-tarif-rp0-angkutan-barang-via-celukan-bawang",
-      "source": "antaranews.com",
-      "summary": "Pemerintah memberikan insentif tarif penyeberangan Rp0 bagi kendaraan angkutan barang yang menggunakan lintas ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-19T01:45:06+07:00"
-    },
-    {
-      "id": "b5d794f5c651",
-      "title": "Gulkarmat Jaktim dibantu TNI padamkan 10 rumah terbakar di Kramat Jati",
-      "url": "https://www.antaranews.com/berita/5928353/gulkarmat-jaktim-dibantu-tni-padamkan-10-rumah-terbakar-di-kramat-jati",
-      "source": "antaranews.com",
-      "summary": "Suku Dinas Penanggulangan Kebakaran dan Penyelamatan (Gulkarmat) Jakarta Timur dengan bantuan TNI Angkatan Darat (AD) ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-19T01:39:02+07:00"
-    },
-    {
-      "id": "4734173366c8",
-      "title": "Jelang lawan Tottenham, Liverpool terancam tanpa Virgil van Dijk",
-      "url": "https://www.antaranews.com/berita/5928350/jelang-lawan-tottenham-liverpool-terancam-tanpa-virgil-van-dijk",
-      "source": "antaranews.com",
-      "summary": "Pelatih Liverpool Andoni Iraola mengungkapkan kapten tim Virgil van Dijk diragukan tampil pada pertandingan pekan ke-16 ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-19T01:35:02+07:00"
-    },
-    {
-      "id": "be7bc03d358c",
-      "title": "Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh",
-      "url": "https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh",
-      "source": "cnnindonesia.com",
-      "summary": "Hujan deras di Mandailing Natal, Sumut, menyebabkan banjir dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung.",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-19T01:30:55+07:00"
-    },
-    {
-      "id": "a5686b8825e1",
-      "title": "Ruas Tol Prosiwangi dibuka fungsional dan gratis selama libur Nataru",
-      "url": "https://www.antaranews.com/video/5928299/ruas-tol-prosiwangi-dibuka-fungsional-dan-gratis-selama-libur-nataru",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Ruas Tol Prosiwangi (Probolinggo, Situbondo, Banyuwangi) dibuka fungsional &nbsp;dari Gerbang Tol Situbondo ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-19T01:24:49+07:00"
-    },
-    {
-      "id": "087e94e9d9e0",
-      "title": "Usai tiga gelar dunia beruntun, timnas MLBB putri bidik gelar keempat",
-      "url": "https://www.antaranews.com/berita/5928344/usai-tiga-gelar-dunia-beruntun-timnas-mlbb-putri-bidik-gelar-keempat",
-      "source": "antaranews.com",
-      "summary": "Tim nasional Mobile Legends: Bang Bang (MLBB) putri Indonesia membidik gelar keempat Kejuaraan Dunia Esports ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T01:20:33+07:00"
-    },
-    {
-      "id": "4c1298a58295",
-      "title": "KPK umumkan berkas perkara enam tersangka kasus Unsoed telah lengkap",
-      "url": "https://www.antaranews.com/berita/5928341/kpk-umumkan-berkas-perkara-enam-tersangka-kasus-unsoed-telah-lengkap",
-      "source": "antaranews.com",
-      "summary": "Komisi Pemberantasan Korupsi (KPK) mengumumkan berkas perkara enam tersangka kasus dugaan korupsi dalam penerimaan ...",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-19T01:18:26+07:00"
-    },
-    {
-      "id": "47ad2130ac69",
-      "title": "KPK raih Rp11,6 miliar dari lelang dalam rangka Hakordia 2026",
-      "url": "https://www.antaranews.com/berita/5928338/kpk-raih-rp116-miliar-dari-lelang-dalam-rangka-hakordia-2026",
-      "source": "antaranews.com",
-      "summary": "Komisi Pemberantasan Korupsi (KPK) meraih Rp11,6 miliar dari pelelangan dalam rangka memperingati Hari Antikorupsi ...",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-19T01:11:09+07:00"
-    },
-    {
-      "id": "f2e5b75980be",
-      "title": "PU: Infrastruktur jalan nasional di Jawa Timur siap dukung Nataru",
-      "url": "https://www.antaranews.com/berita/5928335/pu-infrastruktur-jalan-nasional-di-jawa-timur-siap-dukung-nataru",
-      "source": "antaranews.com",
-      "summary": "Kementerian Pekerjaan Umum (PU) melalui Balai Besar Pelaksanaan Jalan Nasional (BBPJN) Jawa Timur - Bali mengungkapkan ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-19T01:06:19+07:00"
-    },
-    {
-      "id": "3219db05c890",
-      "title": "Polda Bali Kerahkan 3.763 Personel Gabungan Amankan Nataru",
-      "url": "https://www.cnnindonesia.com/nasional/20261218193222-12-1440662/polda-bali-kerahkan-3763-personel-gabungan-amankan-nataru",
-      "source": "cnnindonesia.com",
-      "summary": "Polda Bali siapkan 3.763 personel untuk Operasi Lilin Agung 2026, mengamankan Natal dan Tahun Baru. Fokus pada keamanan dan pelayanan masyarakat.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-19T01:00:54+07:00"
-    },
-    {
-      "id": "bbb07ca79bd9",
-      "title": "Airlangga: Perdagangan RI-UE dibidik naik 30 persen seiring IEU-CEPA",
-      "url": "https://www.antaranews.com/berita/5928332/airlangga-perdagangan-ri-ue-dibidik-naik-30-persen-seiring-ieu-cepa",
-      "source": "antaranews.com",
-      "summary": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyampaikan&nbsp;nilai perdagangan Indonesia&mdash;Uni ...",
-      "topics": [
-        "ekonomi",
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-19T00:57:16+07:00"
-    },
-    {
-      "id": "e4c6604aee9b",
-      "title": "Penyeberangan alternatif Situbondo ke Bali mulai dioperasikan",
-      "url": "https://www.antaranews.com/video/5928329/penyeberangan-alternatif-situbondo-ke-bali-mulai-dioperasikan",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Penyeberangan alternatif Pelabuhan Jangkar, Situbondo, Jawa Timur, ke Pelabuhan Celukan Bawang, Buleleng, ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T00:53:47+07:00"
-    },
-    {
-      "id": "58147735f800",
-      "title": "Andy Royan borong tiga emas dan tiga perak di Track Asia Cup II",
-      "url": "https://www.antaranews.com/berita/5928326/andy-royan-borong-tiga-emas-dan-tiga-perak-di-track-asia-cup-ii",
-      "source": "antaranews.com",
-      "summary": "Pebalap sepeda Indonesia Muhammad Andy Royan meraih enam medali dengan rincian tiga emas dan tiga perak pada Track Asia ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T00:40:10+07:00"
-    },
-    {
-      "id": "abb4c446675d",
-      "title": "Kapolri Perkuat Pencegahan Karhutla, Target Zero Kebakaran pada 2027",
-      "url": "https://www.cnnindonesia.com/nasional/20261218214838-12-1440709/kapolri-perkuat-pencegahan-karhutla-target-zero-kebakaran-pada-2027",
-      "source": "cnnindonesia.com",
-      "summary": "Kapolri Jenderal Suyudi Ario Seto memperkuat pencegahan karhutla menjelang 2027. Kerja sama lintas sektor diharapkan capai target zero karhutla.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-19T00:30:14+07:00"
-    },
-    {
-      "id": "286d36e24a24",
-      "title": "Menko PM minta anggaran seremonial dialihkan pengembangan wirausaha",
-      "url": "https://www.antaranews.com/berita/5928323/menko-pm-minta-anggaran-seremonial-dialihkan-pengembangan-wirausaha",
-      "source": "antaranews.com",
-      "summary": "Menteri Koordinator Bidang Pemberdayaan Masyarakat (Menko PM),&nbsp;Abdul Muhaimin Iskandar mendorong pengalihan ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-19T00:00:35+07:00"
-    },
-    {
-      "id": "d48d7440e66e",
-      "title": "RI-AS sepakati tarif 18 persen, turun dari ancaman awal 32 persen",
-      "url": "https://www.antaranews.com/video/5928311/ri-as-sepakati-tarif-18-persen-turun-dari-ancaman-awal-32-persen",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Menko Perekonomian Airlangga Hartarto, Jumat (18/12), mengatakan Indonesia dan Amerika Serikat menyepakati ...",
-      "topics": [
-        "ekonomi",
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T23:46:31+07:00"
-    },
-    {
-      "id": "f2564c80a82b",
-      "title": "15 deteni asal Filipina dipindahkan ke Rudenim Manado",
-      "url": "https://www.antaranews.com/berita/5928320/15-deteni-asal-filipina-dipindahkan-ke-rudenim-manado",
-      "source": "antaranews.com",
-      "summary": "Sebanyak 15 deteni asal negara tetangga Filipina dari Kantor Imigrasi Kelas II TPI Kepulauan Sangihe dipindahkan ke ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T23:45:58+07:00"
-    },
-    {
-      "id": "0fade5a34343",
-      "title": "Menko Airlangga: RI amankan batas atas tarif tambahan AS 18 persen",
-      "url": "https://www.antaranews.com/berita/5928317/menko-airlangga-ri-amankan-batas-atas-tarif-tambahan-as-18-persen",
-      "source": "antaranews.com",
-      "summary": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mengatakan, Indonesia berhasil mengamankan batas atas tarif ...",
-      "topics": [
-        "ekonomi",
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T23:45:45+07:00"
-    },
-    {
-      "id": "192a61e39a69",
-      "title": "Pemerintah siapkan stimulus Rp31,7 T guna kejar pertumbuhan 6 persen",
-      "url": "https://www.antaranews.com/berita/5928314/pemerintah-siapkan-stimulus-rp317-t-guna-kejar-pertumbuhan-6-persen",
-      "source": "antaranews.com",
-      "summary": "Pemerintah menyiapkan stimulus ekonomi senilai Rp31,7 triliun pada 2027 guna menjaga daya beli masyarakat sekaligus ...",
-      "topics": [
-        "ekonomi",
-        "teknologi"
-      ],
-      "published": "2026-12-18T23:35:32+07:00"
-    },
-    {
-      "id": "bd9bb752eb2f",
-      "title": "Kejari Tarakan tahan kontraktor tersangka korupsi TPA Juata Kerikil",
-      "url": "https://www.antaranews.com/video/5928302/kejari-tarakan-tahan-kontraktor-tersangka-korupsi-tpa-juata-kerikil",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Kejaksaan Negeri Tarakan resmi menahan kontraktor pelaksana berinisial C-K pada Jumat (18/12/2026) terkait ...",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T23:33:04+07:00"
-    },
-    {
-      "id": "2d34eb95db56",
-      "title": "Dominic McLaughlin ingin tampilkan sisi baru Harry Potter",
-      "url": "https://www.antaranews.com/berita/5928308/dominic-mclaughlin-ingin-tampilkan-sisi-baru-harry-potter",
-      "source": "antaranews.com",
-      "summary": "Aktor Dominic McLaughlin mengungkapkan berusaha menghadirkan sosok Harry Potter dengan ciri khasnya sendiri.\n\nMenurut ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T23:32:56+07:00"
-    },
-    {
-      "id": "67d6801bac9e",
-      "title": "Bareskrim Ungkap 5 Sosok Pemberi Info Prabowo: Pekerja di Hambalang",
-      "url": "https://www.cnnindonesia.com/nasional/20261218223611-12-1440715/bareskrim-ungkap-5-sosok-pemberi-info-prabowo-pekerja-di-hambalang",
-      "source": "cnnindonesia.com",
-      "summary": "Bareskrim Polri ungkap identitas pemberi informasi kepada tersangka makar terkait Presiden Prabowo. Lima pekerja di kediaman Prabowo diperiksa tanpa paksaan.",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T23:30:36+07:00"
-    },
-    {
-      "id": "9520ba6df42a",
-      "title": "Robert Pattinson-Matt Reeves produseri remake film “The Hidden”",
-      "url": "https://www.antaranews.com/berita/5928305/robert-pattinson-matt-reeves-produseri-remake-film-the-hidden",
-      "source": "antaranews.com",
-      "summary": "Aktor Robert Pattinson dan sutradara Matt Reeves kembali berkolaborasi dalam proyek film terbaru dengan menjadi ...",
-      "topics": [
-        "hiburan"
-      ],
-      "published": "2026-12-18T23:26:50+07:00"
-    },
-    {
-      "id": "6d2367d4990d",
-      "title": "KAI petakan 106 titik rawan di Jawa, 50 persen di Daop 2 Bandung",
-      "url": "https://www.antaranews.com/video/5928296/kai-petakan-106-titik-rawan-di-jawa-50-persen-di-daop-2-bandung",
-      "source": "antaranews.com",
-      "summary": "ANTARA - PT Kereta Api Indonesia (KAI) memetakan sekitar 106 titik rawan gangguan cuaca ekstrem di Pulau Jawa menjelang ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T23:19:15+07:00"
-    },
-    {
-      "id": "c108e5b89d6c",
-      "title": "​Tarif nol persen IEU-CEPA, RI bidik dagang Eropa naik 30 persen",
-      "url": "https://www.antaranews.com/video/5928290/tarif-nol-persen-ieu-cepa-ri-bidik-dagang-eropa-naik-30-persen",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyatakan Indonesia menargetkan pertumbuhan ...",
-      "topics": [
-        "ekonomi",
-        "politik",
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T23:13:36+07:00"
-    },
-    {
-      "id": "b75f2ec82453",
-      "title": "Tangki 50 tahun diduga bocor, gas amonia paksa sepuluh KK mengungsi",
-      "url": "https://www.antaranews.com/video/5928278/tangki-50-tahun-diduga-bocor-gas-amonia-paksa-sepuluh-kk-mengungsi",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Kebocoran gas amonia yang diduga akibat tangki berusia sekitar 50 tahun di bekas pabrik es KUD Makaryo Mina, ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T23:12:07+07:00"
-    },
-    {
-      "id": "c1aca8139720",
-      "title": "MLBB putri Indonesia juara IESF WEC 2026",
-      "url": "https://www.antaranews.com/berita/5928293/mlbb-putri-indonesia-juara-iesf-wec-2026",
-      "source": "antaranews.com",
-      "summary": "Tim nasional Mobile Legends: Bang Bang (MLBB) putri Indonesia berhasil menjadi juara dalam kejuaraan dunia esports ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T23:11:57+07:00"
-    },
-    {
-      "id": "5e4185e64595",
-      "title": "Chery Group siap luncurkan 8 model elektrifikasi pada 2027",
-      "url": "https://otomotif.antaranews.com/berita/5928287/chery-group-siap-luncurkan-8-model-elektrifikasi-pada-2027",
-      "source": "antaranews.com",
-      "summary": "Chery Group Indonesia menyiapkan delapan model kendaraan elektrifikasi dengan empat teknologi berbeda untuk pasar ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T23:07:57+07:00"
-    },
-    {
-      "id": "d68068afc623",
-      "title": "Kementerian PU: Dua ruas tol difungsionalkan mendukung Nataru di Jatim",
-      "url": "https://www.antaranews.com/berita/5928284/kementerian-pu-dua-ruas-tol-difungsionalkan-mendukung-nataru-di-jatim",
-      "source": "antaranews.com",
-      "summary": "Kementerian Pekerjaan Umum (PU) melalui Badan Pengatur Jalan Tol (BPJT) mengungkapkan dua ruas tol, yakni Jalan Tol ...",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T23:07:14+07:00"
-    },
-    {
-      "id": "213a56dd2855",
-      "title": "Pemerintah siapkan Rp4,28 triliun untuk program kewirausahaan 2027",
-      "url": "https://www.antaranews.com/berita/5928281/pemerintah-siapkan-rp428-triliun-untuk-program-kewirausahaan-2027",
-      "source": "antaranews.com",
-      "summary": "Pemerintah menyiapkan anggaran Rp4,28 triliun untuk mendukung 216 kegiatan pengembangan kewirausahaan pada 2027 yang ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T22:59:03+07:00"
-    },
-    {
-      "id": "3d126aef4d82",
-      "title": "Motorola Razr Flex 27 dikabarkan bakal pakai chip canggih Snapdragon",
-      "url": "https://www.antaranews.com/berita/5928275/motorola-razr-flex-27-dikabarkan-bakal-pakai-chip-canggih-snapdragon",
-      "source": "antaranews.com",
-      "summary": "Ponsel lipat layar lebar perdana milik Motorola, Razr Flex 27 yang rencananya debut pada 6 Januari 2027, dilaporkan ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:56:39+07:00"
-    },
-    {
-      "id": "c08d19699d4b",
-      "title": "Airlangga Pastikan IEU-CEPA Berlaku 1 Januari 2027 Tanpa Jeda",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218221657-92-1440712/airlangga-pastikan-ieu-cepa-berlaku-1-januari-2027-tanpa-jeda",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Menteri Airlangga Hartarto mengumumkan IEU-CEPA mulai berlaku 1 Januari 2027, memberikan bea masuk nol persen untuk 90,4% produk Indonesia.",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:55:20+07:00"
-    },
-    {
-      "id": "0ec79fbbadad",
-      "title": "DJKI catat permohonan kekayaan intelektual tumbuh 15,15 persen",
-      "url": "https://www.antaranews.com/berita/5928272/djki-catat-permohonan-kekayaan-intelektual-tumbuh-1515-persen",
-      "source": "antaranews.com",
-      "summary": "Direktorat Jenderal Kekayaan Intelektual (DJKI) Kementerian Hukum (Kemenkum) RI mencatat terdapat 412.057 permohonan ...",
-      "topics": [
-        "politik",
-        "sosial"
-      ],
-      "published": "2026-12-18T22:52:51+07:00"
-    },
-    {
-      "id": "655bddc96e79",
-      "title": "Rahmat Erwin pemegang gelar Guinness World Records terbanyak di RI",
-      "url": "https://www.antaranews.com/berita/5928269/rahmat-erwin-pemegang-gelar-guinness-world-records-terbanyak-di-ri",
-      "source": "antaranews.com",
-      "summary": "Lifter Rahmat Erwin Abdullah menjadi pemegang gelar Guinness World Records (GWR) terbanyak di Indonesia setelah dua ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T22:51:58+07:00"
-    },
-    {
-      "id": "c2dbccd76d48",
-      "title": "OnePlus Turbo 7 debut dengan baterai 10.000 mAh dan layar 165 Hz",
-      "url": "https://www.antaranews.com/berita/5928266/oneplus-turbo-7-debut-dengan-baterai-10000-mah-dan-layar-165-hz",
-      "source": "antaranews.com",
-      "summary": "OnePlus resmi meluncurkan ponsel pintar OnePlus Turbo 7 di China sebagai perangkat pertamanya yang dibekali baterai ...",
-      "topics": [
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T22:49:50+07:00"
-    },
-    {
-      "id": "61ac8a6bea1a",
-      "title": "Anggota DPR minta Panselnas CPNS objektif nilai jejak digital pelamar",
-      "url": "https://www.antaranews.com/berita/5928263/anggota-dpr-minta-panselnas-cpns-objektif-nilai-jejak-digital-pelamar",
-      "source": "antaranews.com",
-      "summary": "Anggota Komisi II DPR RI Muhammad Khozin meminta Panitia Seleksi Nasional (Panselnas) Calon Pegawai Negeri Sipil (CPNS) ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:48:32+07:00"
-    },
-    {
-      "id": "cc498c6a83d4",
-      "title": "Rekomendasi buah dan rempah untuk racikan americano",
-      "url": "https://www.antaranews.com/berita/5928260/rekomendasi-buah-dan-rempah-untuk-racikan-americano",
-      "source": "antaranews.com",
-      "summary": "Perpaduan kopi americano dengan rasa buah dan rempah dapat menjadi alternatif bagi penikmat kopi yang ingin mencoba ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T22:45:30+07:00"
-    },
-    {
-      "id": "2ee7e7b7c59b",
-      "title": "Pramono Yakin Perayaan Hut The Jakmania Berlangsung Aman dan Tertib",
-      "url": "https://www.cnnindonesia.com/nasional/20261218215410-20-1440710/pramono-yakin-perayaan-hut-the-jakmania-berlangsung-aman-dan-tertib",
-      "source": "cnnindonesia.com",
-      "summary": "Gubernur DKI Jakarta Pramono Anung umumkan perayaan ulang tahun The Jakmania di eks Istiqlal. Acara selawatan diharapkan berlangsung tertib dan aman.",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T22:45:20+07:00"
-    },
-    {
-      "id": "5f257a0e45d1",
-      "title": "Dua Desa Bakti BCA sabet gelar desa wisata terbaik Dunia 2026",
-      "url": "https://www.antaranews.com/berita/5928257/dua-desa-bakti-bca-sabet-gelar-desa-wisata-terbaik-dunia-2026",
-      "source": "antaranews.com",
-      "summary": "Dua desa wisata binaan Bakti BCA, yaitu Desa Wisata Taro, Bali, dan Desa Wisata Bilebante, Nusa Tenggara Barat (NTB), ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:44:00+07:00"
-    },
-    {
-      "id": "7ade8168384f",
-      "title": "Kejar pemulihan sungai 2027, 21 sabo dam dibangun di Tanah Datar",
-      "url": "https://www.antaranews.com/video/5928254/kejar-pemulihan-sungai-2027-21-sabo-dam-dibangun-di-tanah-datar",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Satgas Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Sumatera menargetkan penyelesaian penanganan ...",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T22:43:37+07:00"
-    },
-    {
-      "id": "fb08e6108c1e",
-      "title": "Menteri HAM dorong pendekatan persuasif redam konflik di Kendari",
-      "url": "https://www.antaranews.com/video/5928239/menteri-ham-dorong-pendekatan-persuasif-redam-konflik-di-kendari",
-      "source": "antaranews.com",
-      "summary": "ANTARA - &#8203;Menteri HAM Natalius Pigai mendorong pemerintah daerah serta tokoh masyarakat mengedepankan pendekatan ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:41:35+07:00"
-    },
-    {
-      "id": "df2fd26c0bfa",
-      "title": "Hadapi Nataru, Bandara Sultan Hasanuddin siapkan 426 ekstra flight",
-      "url": "https://www.antaranews.com/video/5928233/hadapi-nataru-bandara-sultan-hasanuddin-siapkan-426-ekstra-flight",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Bandara Internasional Sultan Hasanuddin menyiapkan 426 penerbangan tambahan pada 12 rute yang melibatkan lima ...",
-      "topics": [
-        "internasional"
-      ],
-      "published": "2026-12-18T22:40:40+07:00"
-    },
-    {
-      "id": "d44c2cd4577a",
-      "title": "JK tekankan guru Athirah kedepankan mutu akademik",
-      "url": "https://www.antaranews.com/berita/5928251/jk-tekankan-guru-athirah-kedepankan-mutu-akademik",
-      "source": "antaranews.com",
-      "summary": "Tokoh nasional sekaligus pendiri Sekolah Islam Athirah Jusuf Kalla (JK) menekankan guru-guru di sekolah itu ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T22:39:20+07:00"
-    },
-    {
-      "id": "ce25d48ab19e",
-      "title": "Bintang Pranata naik kelas ke Red Bull MotoGP Rookies Cup 2027",
-      "url": "https://www.antaranews.com/berita/5928248/bintang-pranata-naik-kelas-ke-red-bull-motogp-rookies-cup-2027",
-      "source": "antaranews.com",
-      "summary": "Pembalap muda Indonesia Bintang Pranata Sukma akan melanjutkan kariernya di ajang Red Bull MotoGP Rookies Cup 2027 ...",
-      "topics": [
-        "teknologi",
-        "olahraga"
-      ],
-      "published": "2026-12-18T22:38:59+07:00"
-    },
-    {
-      "id": "0e7d57a0e093",
-      "title": "Polri sita lima senjata api dari Kombes FH dalam kasus makar",
-      "url": "https://www.antaranews.com/berita/5928245/polri-sita-lima-senjata-api-dari-kombes-fh-dalam-kasus-makar",
-      "source": "antaranews.com",
-      "summary": "Direktorat Tindak Pidana Umum (Dittipidum) Bareskrim Polri menyita lima pucuk senjata api (senpi) dari Kombes FH yang ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T22:38:50+07:00"
-    },
-    {
-      "id": "8d62c1ddd0bb",
-      "title": "ESDM nilai LNG berpotensi perluas akses gas di luar jaringan transmisi",
-      "url": "https://www.antaranews.com/berita/5928242/esdm-nilai-lng-berpotensi-perluas-akses-gas-di-luar-jaringan-transmisi",
-      "source": "antaranews.com",
-      "summary": "Kementerian Energi dan Sumber Daya Mineral (ESDM) menilai pemanfaatan gas alam cair (liquefied natural gas/LNG) ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:37:43+07:00"
-    },
-    {
-      "id": "860a7e98fec8",
-      "title": "Pemkot Jakpus dan YARSI perkuat penanganan TBC menuju 2030",
-      "url": "https://www.antaranews.com/berita/5928236/pemkot-jakpus-dan-yarsi-perkuat-penanganan-tbc-menuju-2030",
-      "source": "antaranews.com",
-      "summary": "Pemerintah Kota Administrasi Jakarta Pusat berkolaborasi dengan Universitas YARSI memperkuat gerakan penanggulangan ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T22:34:51+07:00"
-    },
-    {
-      "id": "245368897704",
-      "title": "Nusron minta petugas tidak diskriminasi dalam berikan pelayanan",
-      "url": "https://www.antaranews.com/berita/5928230/nusron-minta-petugas-tidak-diskriminasi-dalam-berikan-pelayanan",
-      "source": "antaranews.com",
-      "summary": "Menteri Agraria dan Tata Ruang (ATR)/Kepala Badan Pertanahan Nasional (BPN) Nusron Wahid meminta seluruh insan ...",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T22:33:41+07:00"
-    },
-    {
-      "id": "8139890c6b9d",
-      "title": "Hoaks! Gubernur Pramono izinkan warga Jakarta nyalakan knalpot brong saat tahun baru",
-      "url": "https://www.antaranews.com/berita/5928227/hoaks-gubernur-pramono-izinkan-warga-jakarta-nyalakan-knalpot-brong-saat-tahun-baru",
-      "source": "antaranews.com",
-      "summary": "Jakarta (ANTARA/JACX) &ndash; Gambar Gubernur DKI Jakarta Pramono Anung Wibowo muncul dalam sebuah grafis di TikTok ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T22:33:39+07:00"
-    },
-    {
-      "id": "7d33a3dd1e73",
-      "title": "Gubernur Jatim salurkan Rp1,687 miliar untuk siswa Kabupaten Kediri",
-      "url": "https://www.antaranews.com/berita/5928224/gubernur-jatim-salurkan-rp1687-miliar-untuk-siswa-kabupaten-kediri",
-      "source": "antaranews.com",
-      "summary": "Gubernur Jawa Timur Khofifah Indar Parawansa menyalurkan bantuan pendidikan sebesar Rp1,687 miliar kepada 1.687 siswa ...",
-      "topics": [
-        "politik",
-        "sosial"
-      ],
-      "published": "2026-12-18T22:33:06+07:00"
-    },
-    {
-      "id": "79aade980745",
-      "title": "Polisi Sita Sabu hingga Kotak Disney Princess dari Aa Juju Makanlurrr",
-      "url": "https://www.cnnindonesia.com/nasional/20261218213939-12-1440706/polisi-sita-sabu-hingga-kotak-disney-princess-dari-aa-juju-makanlurrr",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi menangkap selebgram Aa Juju di Apartemen Kalibata City terkait dugaan penyalahgunaan narkoba. Barang bukti sabu dan alat pakai disita.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T21:50:39+07:00"
-    },
-    {
-      "id": "d98796b98490",
-      "title": "Kemenhub Respons Pengusaha soal Relaksasi Angkutan Barang saat Nataru",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218180354-532-1440634/kemenhub-respons-pengusaha-soal-relaksasi-angkutan-barang-saat-nataru",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Kemenhub merespons permintaan pengusaha soal relaksasi pembatasan angkutan barang pada masa Natal 2026 dan Tahun Baru 2027 (Nataru).",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T21:40:38+07:00"
-    },
-    {
-      "id": "3a69da3eb1b3",
-      "title": "Ayah Bos Showroom Tak Percaya Anaknya Bunuh Diri di Rumah Enji",
-      "url": "https://www.cnnindonesia.com/nasional/20261218212227-12-1440703/ayah-bos-showroom-tak-percaya-anaknya-bunuh-diri-di-rumah-enji",
-      "source": "cnnindonesia.com",
-      "summary": "Ayah Steven Stefanus meragukan kabar bunuh diri anaknya di rumah Enji. Dia menduga ada pihak lain yang terlibat dalam kematian Steven.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T21:30:43+07:00"
-    },
-    {
-      "id": "f130fa426fba",
-      "title": "Bahlil Pastikan Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218205331-85-1440696/bahlil-pastikan-harga-bbm-subsidi-tak-naik-sampai-31-desember-2026",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Menko Hilirisasi dan Transisi Energi sekaligus Menteri ESDM Bahlil Lahadalia memastikan harga BBM bersubsidi tak akan naik sampai 31 Desember 2026.",
-      "topics": [
-        "ekonomi",
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T21:23:32+07:00"
-    },
-    {
-      "id": "3773c4fc52a2",
-      "title": "Selebgram Aa Juju 'Makanlurrr' Ditangkap Terkait Kasus Narkoba",
-      "url": "https://www.cnnindonesia.com/nasional/20261218210803-12-1440700/selebgram-aa-juju-makanlurrr-ditangkap-terkait-kasus-narkoba",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi menangkap selebgram Aa Juju terkait penyalahgunaan narkoba jenis sabu. Penangkapan dilakukan di Apartemen Kalibata City, Jakarta Selatan.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T21:11:34+07:00"
-    },
-    {
-      "id": "f3077c005ac7",
-      "title": "OJK Cabut Izin BPR Wira Ardana Sejahtera di Sukoharjo",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218204747-78-1440694/ojk-cabut-izin-bpr-wira-ardana-sejahtera-di-sukoharjo",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "OJK mencabut izin usaha BPR Wira Ardana Sejahtera yang beralamat di Jalan Jenderal Sudirman Nomor 304, Kabupaten Sukoharjo, Jawa Tengah, pada Jumat (18/12).",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T21:05:49+07:00"
-    },
-    {
-      "id": "800c90141141",
-      "title": "Kasus Makar, 5 Senpi Disita dari Rumah Kombes Ferli Hidayat",
-      "url": "https://www.cnnindonesia.com/nasional/20261218205346-12-1440697/kasus-makar-5-senpi-disita-dari-rumah-kombes-ferli-hidayat",
-      "source": "cnnindonesia.com",
-      "summary": "Bareskrim Polri menyita lima senjata api dari rumah Eks Kapolresta Malang Ferli Hidayat, yang ditetapkan sebagai tersangka dalam kasus dugaan makar.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T21:01:44+07:00"
-    },
-    {
-      "id": "6e0293965cef",
-      "title": "Pemerintah Jamin Pasokan Energi dan Stabilitas Harga Jelang Nataru",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218204226-90-1440693/pemerintah-jamin-pasokan-energi-dan-stabilitas-harga-jelang-nataru",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Pemerintah jamin harga BBM, LPG, dan tarif listrik stabil hingga 31 Desember 2026. Kesiapan energi dan mitigasi bencana geologi juga diperkuat selama Nataru.",
-      "topics": [
-        "ekonomi",
-        "sosial"
-      ],
-      "published": "2026-12-18T20:58:28+07:00"
-    },
-    {
-      "id": "049cea49c158",
-      "title": "Kemenhub Ancam Blacklist Agen Perjalanan Online yang Rugikan Konsumen",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218203059-92-1440680/kemenhub-ancam-blacklist-agen-perjalanan-online-yang-rugikan-konsumen",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Kemenhub mengancam akan memasukkan agen perjalanan online (OTA) ke daftar hitam (blacklist) apabila terbukti menerapkan aturan yang merugikan konsumen.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:50:15+07:00"
-    },
-    {
-      "id": "c84cf2e8a10a",
-      "title": "Bareskrim Tetapkan Kombes Ferli Tersangka Baru Kasus Makar",
-      "url": "https://www.cnnindonesia.com/nasional/20261218201454-12-1440677/bareskrim-tetapkan-kombes-ferli-tersangka-baru-kasus-makar",
-      "source": "cnnindonesia.com",
-      "summary": "Bareskrim Polri menetapkan Kombes Pol Ferli Hidayat sebagai tersangka baru dalam kasus makar terhadap Presiden Prabowo. Namanya juga masuk grup Garda Melati.",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:42:08+07:00"
-    },
-    {
-      "id": "cf06660ee537",
-      "title": "OJK mencabut izin usaha BPR Wira Ardana Sejahtera di Sukoharjo, Jateng",
-      "url": "https://www.antaranews.com/berita/5928002/ojk-mencabut-izin-usaha-bpr-wira-ardana-sejahtera-di-sukoharjo-jateng",
-      "source": "antaranews.com",
-      "summary": "Otoritas Jasa Keuangan (OJK) mencabut izin usaha PT Bank Perekonomian Rakyat (BPR) Wira Ardana Sejahtera di Kabupaten ...",
-      "topics": [
-        "ekonomi"
-      ],
-      "published": "2026-12-18T20:38:49+07:00"
-    },
-    {
-      "id": "638881bcf965",
-      "title": "Menteri HAM terima 6 rekomendasi hasil kaukus delegasi Sultra",
-      "url": "https://www.antaranews.com/berita/5927996/menteri-ham-terima-6-rekomendasi-hasil-kaukus-delegasi-sultra",
-      "source": "antaranews.com",
-      "summary": "Menteri Hak Asasi Manusia (HAM) Natalius Pigai menerima enam butir rekomendasi hasil kaukus delegasi Sulawesi Tenggara ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:38:01+07:00"
-    },
-    {
-      "id": "7782dbbefbe1",
-      "title": "Banjir bandang endam permukiman warga  Bekare Ponorogo",
-      "url": "https://www.antaranews.com/berita/5927993/banjir-bandang-endam-permukiman-warga-bekare-ponorogo",
-      "source": "antaranews.com",
-      "summary": "Hujan deras mengguyur wilayah selatan Kabupaten Ponorogo, Jawa Timur, memicu luapan sungai yang mengakibatkan banjir ...",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T20:37:35+07:00"
-    },
-    {
-      "id": "d8e86c92a27f",
-      "title": "KSOP: Pengangkatan bangkai KM Virgo di Laut Jawa tuntas pada Juni 2027",
-      "url": "https://www.antaranews.com/berita/5927990/ksop-pengangkatan-bangkai-km-virgo-di-laut-jawa-tuntas-pada-juni-2027",
-      "source": "antaranews.com",
-      "summary": "Kantor Kesyahbandaran dan Otoritas Pelabuhan (KSOP) Kelas I Banjarmasin, Kalimantan Selatan&nbsp;mengatakan operasi ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:33:48+07:00"
-    },
-    {
-      "id": "0522eaec75ff",
-      "title": "XCMG Perkuat Pengembangan Tenaga Kerja Lokal dengan Mendirikan Pusat Pelatihan Bersama di Indonesia",
-      "url": "https://www.antaranews.com/berita/5927987/xcmg-perkuat-pengembangan-tenaga-kerja-lokal-dengan-mendirikan-pusat-pelatihan-bersama-di-indonesia",
-      "source": "antaranews.com",
-      "summary": "Pada 15 Desember lalu, XCMG menandatangani perjanjian kerja sama strategis yang melibatkan empat pihak sekaligus ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:32:23+07:00"
-    },
-    {
-      "id": "c29e7da82454",
-      "title": "Hari Pekerja Migran 2026, KP2MI tegaskan tujuh komitmen strategis",
-      "url": "https://www.antaranews.com/video/5927942/hari-pekerja-migran-2026-kp2mi-tegaskan-tujuh-komitmen-strategis",
-      "source": "antaranews.com",
-      "summary": "ANTARA - &#8203;Kementerian Perlindungan Pekerja Migran Indonesia memperingati Hari Pekerja Migran Internasional 2026 ...",
-      "topics": [
-        "politik",
-        "internasional"
-      ],
-      "published": "2026-12-18T20:32:09+07:00"
-    },
-    {
-      "id": "3d02533dc022",
-      "title": "BGN Kembalikan Uang MBG ke Kas Negara Rp64,35 T",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218201941-92-1440678/bgn-kembalikan-uang-mbg-ke-kas-negara-rp6435-t",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "BGN mengembalikan anggaran sebesar Rp64,35 triliun ke kas negara dari total pagu Rp268 triliun yang diterima untuk program Makan Bergizi Gratis (MBG) pada 2026.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:30:45+07:00"
-    },
-    {
-      "id": "d5fcd25caad2",
-      "title": "Polrestro Jakut siapkan delapan pos amankan Nataru",
-      "url": "https://www.antaranews.com/berita/5927984/polrestro-jakut-siapkan-delapan-pos-amankan-nataru",
-      "source": "antaranews.com",
-      "summary": "Polres Metro (Polrestro) Jakarta Utara menyiapkan delapan pos dalam mengamankan perayaan Natal 2026 dan Tahun Baru 2027 ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:29:43+07:00"
-    },
-    {
-      "id": "c58d5cd4b560",
-      "title": "Pemerintah bentuk tim lintas kementerian, kawal pengelolaan sampah",
-      "url": "https://www.antaranews.com/video/5927900/pemerintah-bentuk-tim-lintas-kementerian-kawal-pengelolaan-sampah",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Pemerintah membentuk tim untuk memastikan pengolahan sampah menjadi energi listrik (PSEL) secara secara ...",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T20:28:33+07:00"
-    },
-    {
-      "id": "e69e66972f68",
-      "title": "Pemain DOTA 2 Indonesia harapkan turnamen rutin untuk regenerasi",
-      "url": "https://www.antaranews.com/berita/5927981/pemain-dota-2-indonesia-harapkan-turnamen-rutin-untuk-regenerasi",
-      "source": "antaranews.com",
-      "summary": "Pemain esports DOTA 2 Indonesia Tri &ldquo;Jhocam&rdquo; Kuncoro dan Rafli &ldquo;Mikoto&rdquo; Fathurrahman ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:28:07+07:00"
-    },
-    {
-      "id": "16e5cec18517",
-      "title": "Puslabfor Temukan Proyektil 20 Meter dari Lokasi TKP di Rumah Enji",
-      "url": "https://www.cnnindonesia.com/nasional/20261218195951-12-1440671/puslabfor-temukan-proyektil-20-meter-dari-lokasi-tkp-di-rumah-enji",
-      "source": "cnnindonesia.com",
-      "summary": "Puslabfor Polri temukan proyektil peluru 20 meter dari lokasi tewasnya pengusaha showroom SS. Uji balistik dan pemeriksaan darah dilakukan untuk penyelidikan.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:25:47+07:00"
-    },
-    {
-      "id": "3dab67c9c183",
-      "title": "Sudah tiga anak di Gaza meninggal akibat cuaca ekstrem",
-      "url": "https://www.antaranews.com/berita/5927978/sudah-tiga-anak-di-gaza-meninggal-akibat-cuaca-ekstrem",
-      "source": "antaranews.com",
-      "summary": "Seorang bayi perempuan Palestina berusia 33 hari meninggal dunia akibat terpapar cuaca dingin ekstrem dan penurunan ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:20:52+07:00"
-    },
-    {
-      "id": "bf2dd3af4c59",
-      "title": "KAI Daop 7 Madiun: Perbaikan geometri 107 perlintasan sebidang tuntas",
-      "url": "https://www.antaranews.com/berita/5927969/kai-daop-7-madiun-perbaikan-geometri-107-perlintasan-sebidang-tuntas",
-      "source": "antaranews.com",
-      "summary": "PT Kereta Api Indonesia (Persero) Daerah Operasi 7 Madiun, Jawa Timur, menegaskan telah menuntaskan 100 persen program ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:14:55+07:00"
-    },
-    {
-      "id": "c46211776975",
-      "title": "Kemkomdigi tingkatkan koordinasi cegah penipuan digital saat Nataru",
-      "url": "https://www.antaranews.com/berita/5927966/kemkomdigi-tingkatkan-koordinasi-cegah-penipuan-digital-saat-nataru",
-      "source": "antaranews.com",
-      "summary": "Kementerian Komunikasi dan Digital (Kemkomdigi) meningkatkan koordinasi dengan operator seluler untuk mengantisipasi ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:12:52+07:00"
-    },
-    {
-      "id": "749389b3563b",
-      "title": "Tol Tangerang Merak Siagakan 16 Pompa Air Siaga Banjir Saat Nataru",
-      "url": "https://www.cnnindonesia.com/nasional/20261218184346-12-1440640/tol-tangerang-merak-siagakan-16-pompa-air-siaga-banjir-saat-nataru",
-      "source": "cnnindonesia.com",
-      "summary": "Astra Tol Tamer siapkan 16 pompa air dan layanan tambahan untuk antisipasi banjir dan lonjakan kendaraan selama libur Natal dan Tahun Baru 2027.",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T20:12:10+07:00"
-    },
-    {
-      "id": "1ad950af2f3f",
-      "title": "KAI siapkan tombol darurat di enam perlintasan kereta api di Blora",
-      "url": "https://www.antaranews.com/berita/5927963/kai-siapkan-tombol-darurat-di-enam-perlintasan-kereta-api-di-blora",
-      "source": "antaranews.com",
-      "summary": "PT Kereta Api Indonesia Daerah Operasi 4 Semarang, Jawa Tengah, menyiapkan perangkat panic button atau tombol darurat ...",
-      "topics": [
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T20:11:49+07:00"
-    },
-    {
-      "id": "8d98ba382e2b",
-      "title": "Protes di Kathmandu kutuk Israel yang bunuh tentara Nepal di Suriah",
-      "url": "https://www.antaranews.com/berita/5927960/protes-di-kathmandu-kutuk-israel-yang-bunuh-tentara-nepal-di-suriah",
-      "source": "antaranews.com",
-      "summary": "Masyarakat Nepal di ibu kota Kathmandu menggelar unjuk rasa untuk memprotes gugurnya empat personel penjaga perdamaian ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:11:02+07:00"
-    },
-    {
-      "id": "e5200e10726b",
-      "title": "Kapolri Naikkan Pangkat 86 Pati dan 2 PNS Polri, Ada Kadivkum Polri",
-      "url": "https://www.cnnindonesia.com/nasional/20261218195839-12-1440672/kapolri-naikkan-pangkat-86-pati-dan-2-pns-polri-ada-kadivkum-polri",
-      "source": "cnnindonesia.com",
-      "summary": "Kapolri Suyudi Ario Seto menaikkan pangkat 86 perwira tinggi dan 2 PNS Polri. Kenaikan ini sebagai apresiasi atas dedikasi dan kinerja mereka.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:10:21+07:00"
-    },
-    {
-      "id": "9b9437eedb33",
-      "title": "PB Pordi tekankan regulasi profesional dalam tata kelola organisasi",
-      "url": "https://www.antaranews.com/berita/5927957/pb-pordi-tekankan-regulasi-profesional-dalam-tata-kelola-organisasi",
-      "source": "antaranews.com",
-      "summary": "Pengurus Besar Perkumpulan Olahraga Domino Indonesia (PB Pordi) menekankan penguatan tata kelola organisasi modern yang ...",
-      "topics": [
-        "olahraga"
-      ],
-      "published": "2026-12-18T20:09:27+07:00"
-    },
-    {
-      "id": "15132f2f40c5",
-      "title": "Menko Bahlil kaji penyesuaian harga BBM subsidi pada 2027",
-      "url": "https://www.antaranews.com/video/5927891/menko-bahlil-kaji-penyesuaian-harga-bbm-subsidi-pada-2027",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Kementerian Energi dan Sumber Daya Mineral (ESDM) dan Kementerian Keuangan menghitung anggaran subsidi energi. ...",
-      "topics": [
-        "ekonomi",
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:08:35+07:00"
-    },
-    {
-      "id": "077c3e2c6e21",
-      "title": "Pemkab Banjar perkuat produksi pangan melalui modernisasi pertanian",
-      "url": "https://www.antaranews.com/berita/5927954/pemkab-banjar-perkuat-produksi-pangan-melalui-modernisasi-pertanian",
-      "source": "antaranews.com",
-      "summary": "Pemerintah Kabupaten Banjar, Kalimantan Selatan, memperkuat produksi pangan melalui modernisasi pertanian dengan ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:08:30+07:00"
-    },
-    {
-      "id": "bf0eeb6af9f9",
-      "title": "Menhub resmikan Posko Pusat Angkutan Nataru 2026/2027",
-      "url": "https://www.antaranews.com/berita/5927951/menhub-resmikan-posko-pusat-angkutan-nataru-2026-2027",
-      "source": "antaranews.com",
-      "summary": "Menteri Perhubungan (Menhub) Dudy Purwagandhi meresmikan Posko Pusat Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru ...",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T20:06:25+07:00"
-    },
-    {
-      "id": "fcca3cbda32c",
-      "title": "WhatsApp rilis fitur \"Tema Chat Bersama\" sambut liburan akhir tahun",
-      "url": "https://www.antaranews.com/berita/5927948/whatsapp-rilis-fitur-tema-chat-bersama-sambut-liburan-akhir-tahun",
-      "source": "antaranews.com",
-      "summary": "WhatsApp resmi memperkenalkan fitur baru bernama &quot;Tema Chat Bersama&quot; untuk menghadirkan suasana perayaan ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:06:17+07:00"
-    },
-    {
-      "id": "1d065ac6817a",
-      "title": "DPRD DKI Sahkan 8 Raperda, Termasuk Aturan Kota Layak Anak",
-      "url": "https://www.cnnindonesia.com/nasional/20261218134434-20-1440477/dprd-dki-sahkan-8-raperda-termasuk-aturan-kota-layak-anak",
-      "source": "cnnindonesia.com",
-      "summary": "DPRD DKI Jakarta sahkan 8 Ranperda menjadi Perda, fokus pada perlindungan anak, kesehatan, dan transformasi BUMD untuk pembangunan berkelanjutan.",
-      "topics": [
-        "politik",
-        "sosial"
-      ],
-      "published": "2026-12-18T20:06:06+07:00"
-    },
-    {
-      "id": "2e1077ed45f0",
-      "title": "Dirut Bulog Jawab soal Viral Beras Bansos Bau Apek",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218152825-92-1440521/dirut-bulog-jawab-soal-viral-beras-bansos-bau-apek",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Dirut Bulog Ahmad Rizal Ramdhani tanggapi keluhan kualitas beras bantuan pangan dan menjelaskan pasokan berkualitas baik mencukupi hingga 2027.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:05:39+07:00"
-    },
-    {
-      "id": "43739f1d127b",
-      "title": "Wamenpar sebut Bali sepi karena belum puncak musim libur",
-      "url": "https://www.antaranews.com/berita/5927945/wamenpar-sebut-bali-sepi-karena-belum-puncak-musim-libur",
-      "source": "antaranews.com",
-      "summary": "Wakil Menteri Pariwisata Ni Luh Puspa menyebut kondisi Bali yang kini tampak sepi dari kunjungan wisatawan terjadi ...",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T20:04:30+07:00"
-    },
-    {
-      "id": "90a6cf8363b7",
-      "title": "Polisi amankan senjata api terkait kasus kematian pria di Depok",
-      "url": "https://www.antaranews.com/berita/5927939/polisi-amankan-senjata-api-terkait-kasus-kematian-pria-di-depok",
-      "source": "antaranews.com",
-      "summary": "Polda Metro Jaya mengamankan satu pucuk senjata api jenis Glock 26 kaliber 9 x 19 milimeter sebagai barang bukti guna ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T20:02:27+07:00"
-    },
-    {
-      "id": "776c644838a0",
-      "title": "KPK duga mantan Rektor Unsoed dkk terima suap sejak 2022 hingga Rp21 M",
-      "url": "https://www.antaranews.com/berita/5927936/kpk-duga-mantan-rektor-unsoed-dkk-terima-suap-sejak-2022-hingga-rp21-m",
-      "source": "antaranews.com",
-      "summary": "Komisi Pemberantasan Korupsi (KPK) menduga mantan Rektor Universitas Jenderal Soedirman (Unsoed) berinisial AS dan ...",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-18T20:02:00+07:00"
-    },
-    {
-      "id": "893078ccfb70",
-      "title": "Daop 6 catat masih tersedia 149.160 tempat duduk Angkutan Nataru 2027",
-      "url": "https://www.antaranews.com/berita/5927930/daop-6-catat-masih-tersedia-149160-tempat-duduk-angkutan-nataru-2027",
-      "source": "antaranews.com",
-      "summary": "PT Kereta Api Indonesia (Persero) Daerah Operasi (Daop) 6 Yogyakarta mencatat masih tersedia sekitar 149.160 tempat ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T20:01:05+07:00"
-    },
-    {
-      "id": "1961c9210ecb",
-      "title": "KSOP: Tim cari kembali 53 korban KM Virgo yang masih hilang",
-      "url": "https://www.antaranews.com/berita/5927927/ksop-tim-cari-kembali-53-korban-km-virgo-yang-masih-hilang",
-      "source": "antaranews.com",
-      "summary": "Kantor Kesyahbandaran dan Otoritas Pelabuhan (KSOP) Kelas I Banjarmasin, Kalimantan Selatan&nbsp;mengatakan tim salvage ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:58:32+07:00"
-    },
-    {
-      "id": "4d6907d4cf20",
-      "title": "Lanny J. Davis & Associates LLC: Kesaksian Jacob Sims di Senat Lanjutkan Kampanye Pencemaran Nama Baik Terhadap Yim Leak dengan Tuduhan “Bersalah Karena Ada Keterkaitan” dan Jaringan Pengaruh yang Seb",
-      "url": "https://www.antaranews.com/berita/5927924/lanny-j-davis-associates-llc-kesaksian-jacob-sims-di-senat-lanjutkan-kampanye-pencemaran-nama-baik-terhadap-yim-leak-dengan-tuduhan-bersalah-karena-ada-keterkaitan-dan-jaringan-pengaruh-yang-seb",
-      "source": "antaranews.com",
-      "summary": "- Lanny J. Davis &amp; Associates LLC selaku penasihat hukum pengusaha asal Kamboja Yim Leak mengeluarkan pernyataan ...",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T19:57:50+07:00"
-    },
-    {
-      "id": "cbd07e462c73",
-      "title": "Buka pasar baru, GIPI soroti potensi penerbangan Padang-Malaysia",
-      "url": "https://www.antaranews.com/berita/5927921/buka-pasar-baru-gipi-soroti-potensi-penerbangan-padang-malaysia",
-      "source": "antaranews.com",
-      "summary": "Gabungan Industri Pariwisata Indonesia (GIPI) menyoroti tingginya potensi pergerakan wisatawan mancanegara (wisman) ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:56:19+07:00"
-    },
-    {
-      "id": "8866137f008c",
-      "title": "Enji Masih Diperiksa di Polda, Sopir Korban Ikut Dimintai Keterangan",
-      "url": "https://www.cnnindonesia.com/nasional/20261218193801-12-1440663/enji-masih-diperiksa-di-polda-sopir-korban-ikut-dimintai-keterangan",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi masih memeriksa Hendri Baskoro alias Enji terkait kematian pengusaha showroom mobil SS yang ditemukan tewas. Kasus ditangani Polda Metro Jaya.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:56:02+07:00"
-    },
-    {
-      "id": "946dc351f743",
-      "title": "Bandara Internasional Juwata Tarakan mulai buka Posko Terpadu Nataru",
-      "url": "https://www.antaranews.com/berita/5927918/bandara-internasional-juwata-tarakan-mulai-buka-posko-terpadu-nataru",
-      "source": "antaranews.com",
-      "summary": "Bandar Udara (Bandara) Internasional Juwata Tarakan, Kalimantan Utara (Kaltara) mulai membuka Posko Terpadu Angkutan ...",
-      "topics": [
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T19:55:21+07:00"
-    },
-    {
-      "id": "d49ca43482fa",
-      "title": "Bahlil Bawa Oleh-oleh dari Jepang Usai Kunjungan Dinas, Apa Saja?",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218194029-85-1440664/bahlil-bawa-oleh-oleh-dari-jepang-usai-kunjungan-dinas-apa-saja",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Menko Hilirisasi dan Energi sekaligus Menteri ESDM Bahlil Lahadalia membeberkan hasil dari perjalanan dinasnya ke Jepang.",
-      "topics": [
-        "politik",
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T19:55:07+07:00"
-    },
-    {
-      "id": "6cec2dff30b0",
-      "title": "Thailand membenarkan 35 warganya bergabung dalam dinas militer Rusia",
-      "url": "https://www.antaranews.com/berita/5927915/thailand-membenarkan-35-warganya-bergabung-dalam-dinas-militer-rusia",
-      "source": "antaranews.com",
-      "summary": "Wakil Perdana Menteri dan Menteri Luar Negeri Thailand Sihasak Phuangketkeow membenarkan 35 warga negara Thailand telah ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:54:02+07:00"
-    },
-    {
-      "id": "6ef6ed4f1596",
-      "title": "Kementerian ATR tingkatkan RDTR terintegrasi OSS permudah perizinan",
-      "url": "https://www.antaranews.com/berita/5927912/kementerian-atr-tingkatkan-rdtr-terintegrasi-oss-permudah-perizinan",
-      "source": "antaranews.com",
-      "summary": "Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN) meningkatkan jumlah Rencana Detail Tata Ruang ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:51:16+07:00"
-    },
-    {
-      "id": "075755139187",
-      "title": "Terminal Kalideres sediakan posko kesehatan hingga ruang laktasi",
-      "url": "https://www.antaranews.com/berita/5927909/terminal-kalideres-sediakan-posko-kesehatan-hingga-ruang-laktasi",
-      "source": "antaranews.com",
-      "summary": "Pengelola Terminal Kalideres, Jakarta Barat, menyiapkan posko kesehatan hingga ruang laktasi untuk menunjang keamanan ...",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-18T19:50:47+07:00"
-    },
-    {
-      "id": "648173f369fd",
-      "title": "Meksiko negosiasikan penurunan tarif dan kepastian komersial dengan AS",
-      "url": "https://www.antaranews.com/berita/5927906/meksiko-negosiasikan-penurunan-tarif-dan-kepastian-komersial-dengan-as",
-      "source": "antaranews.com",
-      "summary": "Dalam konferensi pers hariannya, Presiden Meksiko, Claudia Sheinbaum, mengatakan telah menegosiasikan penurunan tarif ...",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T19:50:42+07:00"
-    },
-    {
-      "id": "7760a78d8242",
-      "title": "KPK dalami uang untuk tersangka ATR/BPN saat jabat Kakanwil BPN Jateng",
-      "url": "https://www.antaranews.com/berita/5927903/kpk-dalami-uang-untuk-tersangka-atr-bpn-saat-jabat-kakanwil-bpn-jateng",
-      "source": "antaranews.com",
-      "summary": "Komisi Pemberantasan Korupsi (KPK) mendalami pemberian uang untuk tersangka kasus dugaan korupsi di lingkungan ...",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-18T19:50:06+07:00"
-    },
-    {
-      "id": "0d1a81f2d41b",
-      "title": "Dataiku: Perusahaan Indonesia perlu fokus pada nilai bisnis AI pada 2027",
-      "url": "https://www.antaranews.com/berita/5927897/dataiku-perusahaan-indonesia-perlu-fokus-pada-nilai-bisnis-ai-pada-2027",
-      "source": "antaranews.com",
-      "summary": "Perusahaan di Indonesia perlu mengalihkan fokus dari sekadar mengadopsi kecerdasan artifisial (AI) menuju pemanfaatan ...",
-      "topics": [
-        "ekonomi",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:48:02+07:00"
-    },
-    {
-      "id": "584a5c0b1bf9",
-      "title": "Pejabat Pemprov Jateng tersangka korupsi perangkat \"smart classroom\"",
-      "url": "https://www.antaranews.com/berita/5927894/pejabat-pemprov-jateng-tersangka-korupsi-perangkat-smart-classroom",
-      "source": "antaranews.com",
-      "summary": "Kejaksaan Tinggi Jawa Tengah (Kejati Jateng) menetapkan Kepala Biro Administrasi Barang dan Jasa Provinsi Jawa Tengah, ...",
-      "topics": [
-        "sosial",
-        "internasional"
-      ],
-      "published": "2026-12-18T19:46:59+07:00"
-    },
-    {
-      "id": "977785c282ce",
-      "title": "Dewan Keamanan PBB beri penghormatan Guterres yang akan purnatugas",
-      "url": "https://www.antaranews.com/berita/5927888/dewan-keamanan-pbb-beri-penghormatan-guterres-yang-akan-purnatugas",
-      "source": "antaranews.com",
-      "summary": "Resolusi 2843, yang diadopsi melalui aklamasi, mengakui kontribusi Guterres bagi perdamaian, keamanan, dan pembangunan ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:46:06+07:00"
-    },
-    {
-      "id": "6f465baca80e",
-      "title": "PNM pastikan bunga KPPS 8 persen tak kurangi pendampingan nasabah",
-      "url": "https://www.antaranews.com/berita/5927885/pnm-pastikan-bunga-kpps-8-persen-tak-kurangi-pendampingan-nasabah",
-      "source": "antaranews.com",
-      "summary": "PT Permodalan Nasional Madani (PNM) memastikan penerapan suku bunga Kredit Perempuan Prasejahtera (KPPS) sebesar 8 ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:45:13+07:00"
-    },
-    {
-      "id": "356a4733c0dc",
-      "title": "DKI akan lakukan percepatan revitalisasi Pasar Minggu",
-      "url": "https://www.antaranews.com/berita/5927882/dki-akan-lakukan-percepatan-revitalisasi-pasar-minggu",
-      "source": "antaranews.com",
-      "summary": "Pemerintah Provinsi (Pemprov) DKI Jakarta akan melakukan percepatan revitalisasi Pasar Minggu dan akan merelokasi 702 ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:44:19+07:00"
-    },
-    {
-      "id": "59e6d7b079d2",
-      "title": "Bocoran baru ungkap layar Samsung Galaxy S27 Pro berukuran 6,48 inci",
-      "url": "https://www.antaranews.com/berita/5927879/bocoran-baru-ungkap-layar-samsung-galaxy-s27-pro-berukuran-648-inci",
-      "source": "antaranews.com",
-      "summary": "Bocoran terbaru mengungkap dimensi pasti dan ukuran layar Samsung Galaxy S27 Pro berdasarkan dokumen rancangan desain ...",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:43:04+07:00"
-    },
-    {
-      "id": "a4592f21c3f1",
-      "title": "“Avengers: Doomsday”: misi perjalanan pahlawan lintas semesta",
-      "url": "https://www.antaranews.com/berita/5927873/avengers-doomsday-misi-perjalanan-pahlawan-lintas-semesta",
-      "source": "antaranews.com",
-      "summary": "Marvel Studios kembali menggandeng sutradara Joe Russo dan Antohny Russo, yang dikenal dengan sebutan Russo ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:42:23+07:00"
-    },
-    {
-      "id": "327b91ffa7fe",
-      "title": "Otoritas sebut pendapatan pertanian Belanda catat penurunan bersejarah",
-      "url": "https://www.antaranews.com/berita/5927870/otoritas-sebut-pendapatan-pertanian-belanda-catat-penurunan-bersejarah",
-      "source": "antaranews.com",
-      "summary": "Kepala Ekonom CBS Peter Hein van Mulligen mengatakan pendapatan pertanian Belanda catat penurunan ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:42:12+07:00"
-    },
-    {
-      "id": "244f4e8edba3",
-      "title": "Pertamina optimalkan 171 SPBU layani wisatawan di Ciayumajakuning",
-      "url": "https://www.antaranews.com/berita/5927867/pertamina-optimalkan-171-spbu-layani-wisatawan-di-ciayumajakuning",
-      "source": "antaranews.com",
-      "summary": "Pertamina Patra Niaga Regional Jawa Bagian Barat (JBB) mengoptimalkan 171 stasiun pengisian bahan bakar umum (SPBU) di ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:41:12+07:00"
-    },
-    {
-      "id": "ef4b263e9c69",
-      "title": "DKI prioritaskan pembangunan puskesmas pembantu di Jati Padang",
-      "url": "https://www.antaranews.com/berita/5927864/dki-prioritaskan-pembangunan-puskesmas-pembantu-di-jati-padang",
-      "source": "antaranews.com",
-      "summary": "Pemerintah Provinsi (Pemprov) DKI Jakarta&nbsp;untuk memprioritaskan pembangunan Puskesmas Pembantu di Kelurahan Jati ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:40:38+07:00"
-    },
-    {
-      "id": "559b3df778ce",
-      "title": "Kolaborasi seniman disabilitas dan nondisabilitas di Para Art Festival di Solo",
-      "url": "https://www.antaranews.com/foto/5927861/kolaborasi-seniman-disabilitas-dan-nondisabilitas-di-para-art-festival-di-solo",
-      "source": "antaranews.com",
-      "summary": "Sejumlah anak disabilitas menampilkan pertunjukkan teater dalam ajang Para Arts Festival 2026 di Gedung Galeri Taman ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:37:41+07:00"
-    },
-    {
-      "id": "8b450225e71f",
-      "title": "Prabowo tiba di Halim usai KTT G20, langsung gelar rapat terbatas",
-      "url": "https://www.antaranews.com/video/5927828/prabowo-tiba-di-halim-usai-ktt-g20-langsung-gelar-rapat-terbatas",
-      "source": "antaranews.com",
-      "summary": "ANTARA - Presiden RI Prabowo Subianto tiba di Tanah Air di Halim Perdanakusuma pada hari ini, Jumat (18/12) sore. ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:37:16+07:00"
-    },
-    {
-      "id": "7972091e16cf",
-      "title": "Astra Tol Cipali benahi struktur jalan jelang libur Nataru",
-      "url": "https://www.antaranews.com/berita/5927858/astra-tol-cipali-benahi-struktur-jalan-jelang-libur-nataru",
-      "source": "antaranews.com",
-      "summary": "Pengelola Jalan Tol Cikopo-Palimanan (Astra Tol Cipali), Jawa Barat, membenahi struktur perkerasan jalan di sejumlah ...",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:36:40+07:00"
-    },
-    {
-      "id": "1ea1167377f8",
-      "title": "Balon Udara Terbakar di Cengkareng Jakbar, Pilot Alami Luka Bakar",
-      "url": "https://www.cnnindonesia.com/nasional/20261218192311-20-1440658/balon-udara-terbakar-di-cengkareng-jakbar-pilot-alami-luka-bakar",
-      "source": "cnnindonesia.com",
-      "summary": "Insiden balon udara terbakar di Cengkareng, Jakarta Barat, menyebabkan satu orang luka bakar. Polisi selidiki penyebab kebakaran, diduga kebocoran gas.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:35:43+07:00"
-    },
-    {
-      "id": "3d9d9c09e63b",
-      "title": "Lebih dari 5 Juta Unduhan dalam Sekitar 1 Tahun Sejak Diluncurkan: Aplikasi Multibahasa Tabelog untuk Para Wisatawan ke Jepang",
-      "url": "https://www.antaranews.com/berita/5927855/lebih-dari-5-juta-unduhan-dalam-sekitar-1-tahun-sejak-diluncurkan-aplikasi-multibahasa-tabelog-untuk-para-wisatawan-ke-jepang",
-      "source": "antaranews.com",
-      "summary": "-Kakaku.com, Inc. mengoperasikan Tabelog (https://tabelog.com/en/), salah satu layanan pencarian dan reservasi restoran ...",
-      "topics": [
-        "teknologi",
-        "internasional"
-      ],
-      "published": "2026-12-18T19:35:20+07:00"
-    },
-    {
-      "id": "948cd2691ffb",
-      "title": "Puncak \"Christmas Carol Colossal\" akan libatkan 3.000 orang",
-      "url": "https://www.antaranews.com/berita/5927852/puncak-christmas-carol-colossal-akan-libatkan-3000-orang",
-      "source": "antaranews.com",
-      "summary": "Wakil Gubernur DKI Jakarta, Rano Karno menyampaikan puncak pertunjukan paduan suara &quot;Christmas Carol ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:34:32+07:00"
-    },
-    {
-      "id": "ca223e28e3c0",
-      "title": "Menkomdigi: Infrastruktur telekomunikasi-digital andal saat Nataru",
-      "url": "https://www.antaranews.com/berita/5927849/menkomdigi-infrastruktur-telekomunikasi-digital-andal-saat-nataru",
-      "source": "antaranews.com",
-      "summary": "Menteri Komunikasi dan Digital (Menkomdigi),&nbsp;Meutya Hafid memastikan infrastruktur telekomunikasi dan digital ...",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:34:23+07:00"
-    },
-    {
-      "id": "8e994f0b3183",
-      "title": "Kemendikdasmen-Kejagung perkuat pengawasan Program Indonesia Pintar",
-      "url": "https://www.antaranews.com/berita/5927846/kemendikdasmen-kejagung-perkuat-pengawasan-program-indonesia-pintar",
-      "source": "antaranews.com",
-      "summary": "Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) menggandeng Kejaksaan Agung melalui Jaksa Agung Muda Bidang ...",
-      "topics": [
-        "politik",
-        "sosial"
-      ],
-      "published": "2026-12-18T19:32:40+07:00"
-    },
-    {
-      "id": "59a60805ea6c",
-      "title": "Jin Young akan bintangi drama bertema komedi superhero",
-      "url": "https://www.antaranews.com/berita/5927843/jin-young-akan-bintangi-drama-bertema-komedi-superhero",
-      "source": "antaranews.com",
-      "summary": "Aktor Jin Young akan membintangi drama terbaru bertema pahlawan super berjudul &ldquo;Eulatchacha&rdquo;, yang ...",
-      "topics": [
-        "hiburan"
-      ],
-      "published": "2026-12-18T19:31:27+07:00"
-    },
-    {
-      "id": "7665a17dd911",
-      "title": "Dishub DKI Tindak 112 Bus di Terminal Bayangan Sepanjang 2026",
-      "url": "https://www.cnnindonesia.com/nasional/20261218191900-25-1440656/dishub-dki-tindak-112-bus-di-terminal-bayangan-sepanjang-2026",
-      "source": "cnnindonesia.com",
-      "summary": "Dishub DKI mengimbau masyarakat membeli tiket di terminal atau kanal resmi dan melaporkan aktivitas terminal bayangan kepada petugas.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:31:02+07:00"
-    },
-    {
-      "id": "cc0cd029ae5b",
-      "title": "PN Surabaya Belum Putuskan Sidang Kasus Silva Terbuka atau Tertutup",
-      "url": "https://www.cnnindonesia.com/nasional/20261218190427-12-1440653/pn-surabaya-belum-putuskan-sidang-kasus-silva-terbuka-atau-tertutup",
-      "source": "cnnindonesia.com",
-      "summary": "Majelis hakim PN Surabaya akan menjadi tempat persidangan kasus perundugan maut siswi SMAN 7 Malang, Silva. Sidang mulai digelar 22 Desember.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:23:44+07:00"
-    },
-    {
-      "id": "113c6b8d4117",
-      "title": "Kepala BGN Respons Klaim Keracunan MBG Turun usai Listyo Ditangkap",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218190524-92-1440651/kepala-bgn-respons-klaim-keracunan-mbg-turun-usai-listyo-ditangkap",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Kepala BGN Sudaryono merespons pernyataan Presiden Prabowo Subianto yang mengaitkan penurunan kasus keracunan MBG dengan penangkapan Listyo Sigit Prabowo.",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T19:15:02+07:00"
-    },
-    {
-      "id": "90c67b4d0195",
-      "title": "PN Surabaya Beber Dakwaan Berlapis 4 Tersangka Pembunuh Silva Malang",
-      "url": "https://www.cnnindonesia.com/nasional/20261218183313-12-1440636/pn-surabaya-beber-dakwaan-berlapis-4-tersangka-pembunuh-silva-malang",
-      "source": "cnnindonesia.com",
-      "summary": "Empat anak terdakwa kasus perundungan maut di Malang bakal menghadapi dakwaan serius, termasuk pembunuhan berencana",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T19:04:03+07:00"
-    },
-    {
-      "id": "183d80b5f97e",
-      "title": "Pemkot Jaksel Bakal Tertibkan PKL di JPO Tanjung Barat",
-      "url": "https://www.cnnindonesia.com/nasional/20261218184856-20-1440641/pemkot-jaksel-bakal-tertibkan-pkl-di-jpo-tanjung-barat",
-      "source": "cnnindonesia.com",
-      "summary": "Wali kota Jakarta Selatan Syafrin Liputo akan menertibkan pedagang kaki lima (PKL) yang berada di jembatan penyeberangan orang (JPO) Tanjung Barat.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T18:56:20+07:00"
-    },
-    {
-      "id": "815f24e7da93",
-      "title": "BPS Tingkatkan Peran Strategis dalam Kerja Sama Statistik China-ASEAN",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218184915-625-1440642/bps-tingkatkan-peran-strategis-dalam-kerja-sama-statistik-china-asean",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "BPS RI memperkuat kerja sama di Forum China-ASEAN 2026. Waka BPS Sonny Budiutomo memimpin delegasi, menandatangani MoU, dan mendorong inovasi statistik.",
-      "topics": [
-        "internasional"
-      ],
-      "published": "2026-12-18T18:53:28+07:00"
-    },
-    {
-      "id": "46cc0212a57e",
-      "title": "Cegah Truk Obesitas, Kemenhub Kaji Tarif Batas Angkutan Logistik",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218172045-92-1440605/cegah-truk-obesitas-kemenhub-kaji-tarif-batas-angkutan-logistik",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Kemenhub kaji penerapan tarif batas untuk angkutan logistik guna tekan praktik ODOL. Kebijakan ini bertujuan jamin keselamatan dan persaingan yang sehat.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T18:40:43+07:00"
-    },
-    {
-      "id": "2b77d0976ed1",
-      "title": "Menko PM Perkuat Ekosistem Wirausaha, Gandeng 37 Kementerian/Lembaga",
-      "url": "https://www.cnnindonesia.com/nasional/20261218182054-25-1440635/menko-pm-perkuat-ekosistem-wirausaha-gandeng-37-kementerian-lembaga",
-      "source": "cnnindonesia.com",
-      "summary": "Muhaimin menilai, pertumbuhan wirausaha memegang peran penting dalam membuka lapangan kerja, mendorong kemandirian ekonomi, serta menekan angka kemiskinan.",
-      "topics": [
-        "ekonomi",
-        "politik",
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T18:24:30+07:00"
-    },
-    {
-      "id": "efac2cad5d90",
-      "title": "HUT BRI ke-131, Ada Bunga KKB Spesial 1,31% untuk Nasabah Prioritas",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218175234-625-1440617/hut-bri-ke-131-ada-bunga-kkb-spesial-131-untuk-nasabah-prioritas",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Program ini menyediakan suku bunga KKB spesial 1,31 persen flat per tahun (p.a.) khusus tenor 12 bulan, dengan fleksibilitas pilihan tenor hingga 5 tahun.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T18:22:31+07:00"
-    },
-    {
-      "id": "a020664c9e11",
-      "title": "Prabowo Tiba di Indonesia Usai Hadiri KTT G20 Miami",
-      "url": "https://www.cnnindonesia.com/nasional/20261218181727-20-1440633/prabowo-tiba-di-indonesia-usai-hadiri-ktt-g20-miami",
-      "source": "cnnindonesia.com",
-      "summary": "Presiden RI Prabowo Subianto tiba kembali di Indonesia pada Jumat (18/12) usai menghadiri rangkaian Konferensi Tingkat Tinggi (KTT) G20 di Miami.",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T18:21:56+07:00"
-    },
-    {
-      "id": "2bf41c4344d1",
-      "title": "Wamenko Dradjad Minta Warga Tak Telan Ramalan Rupiah Bakal Rp25 Ribu",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218170641-532-1440591/wamenko-dradjad-minta-warga-tak-telan-ramalan-rupiah-bakal-rp25-ribu",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Wamenko Dradjad Hari Wibowo ingatkan masyarakat untuk tak percaya prediksi ekonomi pesimistis, termasuk ramalan rupiah tembus Rp25 ribu per dolar AS.",
-      "topics": [
-        "ekonomi"
-      ],
-      "published": "2026-12-18T18:17:35+07:00"
-    },
-    {
-      "id": "95d659b1068d",
-      "title": "Menteri PU Libatkan Warga Lokal dalam Pemulihan Infrastruktur Wamena",
-      "url": "https://www.cnnindonesia.com/nasional/20261218174017-25-1440612/menteri-pu-libatkan-warga-lokal-dalam-pemulihan-infrastruktur-wamena",
-      "source": "cnnindonesia.com",
-      "summary": "Menteri PU Dody Hanggodo meninjau pemulihan infrastruktur di Wamena pasca-kerusuhan, libatkan masyarakat lokal untuk percepat proses pemulihan.",
-      "topics": [
-        "politik"
-      ],
-      "published": "2026-12-18T18:17:17+07:00"
-    },
-    {
-      "id": "8710c9fb423c",
-      "title": "Polisi Ungkap Chat WA Bos Showroom dan Enji soal Tawar Menawar Senpi",
-      "url": "https://www.cnnindonesia.com/nasional/20261218173133-12-1440618/polisi-ungkap-chat-wa-bos-showroom-dan-enji-soal-tawar-menawar-senpi",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi mengungkap komunikasi antara Enji dan pengusaha SS terkait tawar-menawar senjata sebelum SS ditemukan tewas.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T18:08:58+07:00"
-    },
-    {
-      "id": "759c6da6d7a9",
-      "title": "Arif Kurniawan Ditetapkan Jadi Tersangka Kasus Korupsi Nikel",
-      "url": "https://www.cnnindonesia.com/nasional/20261218180055-12-1440630/arif-kurniawan-ditetapkan-jadi-tersangka-kasus-korupsi-nikel",
-      "source": "cnnindonesia.com",
-      "summary": "Kejaksaan Agung (Kejagung) menetapkan tiga tersangka baru kasus dugaan korupsi dan TPPU tata kelola nikel di Sulawesi Tenggara (Sultra) periode 2013-2025.",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-18T18:07:16+07:00"
-    },
-    {
-      "id": "4c47dc2235fe",
-      "title": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
-      "url": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
-      "source": "cnnindonesia.com",
-      "summary": "Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini.",
-      "topics": [
-        "politik",
-        "sosial"
-      ],
-      "published": "2026-12-18T17:52:51+07:00"
-    },
-    {
-      "id": "9e702f5842ce",
-      "title": "Kapolri Bakal Gandeng Komdigi-OJK Atasi Pinjol Menyengsarakan Rakyat",
-      "url": "https://www.cnnindonesia.com/nasional/20261218171838-12-1440604/kapolri-bakal-gandeng-komdigi-ojk-atasi-pinjol-menyengsarakan-rakyat",
-      "source": "cnnindonesia.com",
-      "summary": "Kapolri Jenderal Suyudi Ario Seto berkoordinasi dengan OJK dan Komdigi untuk menangani masalah pinjaman online yang menyengsarakan masyarakat.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T17:48:26+07:00"
-    },
-    {
-      "id": "972357f18867",
-      "title": "Bahlil Janji Hitung Lagi Skema Subsidi BBM untuk 2027",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218164821-85-1440584/bahlil-janji-hitung-lagi-skema-subsidi-bbm-untuk-2027",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Menko ESDM Bahlil janji mencari solusi terkait besarnya subsidi energi yang tumbuh dari Rp400 triliun menjadi Rp800 triliun, demi menjaga harga BBM subsidi.",
-      "topics": [
-        "ekonomi",
-        "teknologi"
-      ],
-      "published": "2026-12-18T17:47:33+07:00"
-    },
-    {
-      "id": "c869544dc66e",
-      "title": "Profil Enji Baskoro, Anak Eks Kapolri di Pusaran Kematian Bos Showroom",
-      "url": "https://www.cnnindonesia.com/nasional/20261218171514-20-1440594/profil-enji-baskoro-anak-eks-kapolri-di-pusaran-kematian-bos-showroom",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi mengungkap lokasi kematian bos showroom mobil SS di rumah Enji Baskoro. Senjata ilegal milik Enji ditemukan di TKP. Kasus masih dalam penyelidikan.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T17:25:46+07:00"
-    },
-    {
-      "id": "abe24569bd0b",
-      "title": "Antam Bidik Ekspansi ke Indonesia Timur hingga 40 ATM Emas pada 2027",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218115405-92-1440414/antam-bidik-ekspansi-ke-indonesia-timur-hingga-40-atm-emas-pada-2027",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "PT Antam berencana ekspansi agresif di luar Jawa, khususnya Indonesia Timur, dengan menambah 40 ATM Emas dan membuka butik baru hingga 2027.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T17:15:57+07:00"
-    },
-    {
-      "id": "a48ec4093278",
-      "title": "91 Persen Pebisnis RI Optimistis Perdagangan Global Terus Tumbuh",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218131731-625-1440447/91-persen-pebisnis-ri-optimistis-perdagangan-global-terus-tumbuh",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "HSBC Global Trade Pulse Survey 2026 mencatat 91 persen pelaku usaha Indonesia yakin perdagangan internasional mereka akan tumbuh dalam dua tahun ke depan.",
-      "topics": [
-        "ekonomi",
-        "internasional"
-      ],
-      "published": "2026-12-18T17:13:11+07:00"
-    },
-    {
-      "id": "d799fcb333cd",
-      "title": "FOTO: Teras Rumah Enji Baskoro di Depok, Lokasi Tewasnya Bos Showroom",
-      "url": "https://www.cnnindonesia.com/nasional/20261218160822-22-1440550/foto-teras-rumah-enji-baskoro-di-depok-lokasi-tewasnya-bos-showroom",
-      "source": "cnnindonesia.com",
-      "summary": "Seorang bos showroom tewas dengan luka tembak di rumah orang lain di kompleks Pesona Khayangan Mungil, Depok. Polresta Depok sebut diduga akhiri hidup sendiri.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T17:10:31+07:00"
-    },
-    {
-      "id": "87f9001b2956",
-      "title": "FOTO: Banjir Melanda Kota Padang dan Padang Pariaman",
-      "url": "https://www.cnnindonesia.com/nasional/20261218133224-22-1440458/foto-banjir-melanda-kota-padang-dan-padang-pariaman",
-      "source": "cnnindonesia.com",
-      "summary": "Pemkab Padang Pariaman mencatat banjir yang terjadi sejak Kamis (17/12) tersebut melanda 17 nagari di delapan kecamatan.",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-18T17:05:42+07:00"
-    },
-    {
-      "id": "249f76f10fdb",
-      "title": "Bos Mobil Tewas di Depok, Polisi Sita Glock 26 Senpi Ilegal Milik Enji",
-      "url": "https://www.cnnindonesia.com/nasional/20261218165233-12-1440589/bos-mobil-tewas-di-depok-polisi-sita-glock-26-senpi-ilegal-milik-enji",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi ungkap senjata ilegal milik Enji Baskoro dalam kasus kematian pengusaha showroom mobil SS. Korban diduga menembak diri sendiri dengan Glock 26.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T17:05:33+07:00"
-    },
-    {
-      "id": "ae3c2081821f",
-      "title": "KDKMP, Langkah Pemerintah Perkuat Ekonomi dan Kemandirian Desa",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261217205010-97-1440225/kdkmp-langkah-pemerintah-perkuat-ekonomi-dan-kemandirian-desa",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Pemerintah dorong Koperasi Desa Merah Putih (KDKMP) sebagai penggerak ekonomi lokal diharapkan tingkatkan akses kebutuhan dan manfaat bagi masyarakat desa.",
-      "topics": [
-        "ekonomi",
-        "teknologi"
-      ],
-      "published": "2026-12-18T17:01:50+07:00"
-    },
-    {
-      "id": "9c093a694bf6",
-      "title": "Pupuk Kujang Perkuat Inovasi Pupuk, NPK Nitrat Diuji di Lahan Petani",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218165210-625-1440587/pupuk-kujang-perkuat-inovasi-pupuk-npk-nitrat-diuji-di-lahan-petani",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "PT Pupuk Kujang memperkenalkan pupuk NPK Nitrat untuk meningkatkan produktivitas pertanian. Program demplot menunjukkan respons positif tanaman dari petani.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T16:55:29+07:00"
-    },
-    {
-      "id": "d6602e14c4c6",
-      "title": "IHSG Meroket 2,57 Persen ke Level 5.191 Akhir Pekan Ini",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218163424-92-1440570/ihsg-meroket-257-persen-ke-level-5191-akhir-pekan-ini",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Pada penutupan IHSG Jumat (18/12), sebanyak 406 saham menguat, 261 terkoreksi, dan 167 stagnan.",
-      "topics": [
-        "ekonomi"
-      ],
-      "published": "2026-12-18T16:45:13+07:00"
-    },
-    {
-      "id": "5dc61a9d2167",
-      "title": "Kasus Bos Showroom Tewas di Rumah Enji Depok Dilimpahkan ke Polda",
-      "url": "https://www.cnnindonesia.com/nasional/20261218162958-12-1440569/kasus-bos-showroom-tewas-di-rumah-enji-depok-dilimpahkan-ke-polda",
-      "source": "cnnindonesia.com",
-      "summary": "Kasus pengusaha showroom mobil SS tewas di Depok kini ditangani Polda Metro. Semula kasus itu ditangani Polrestro Depok, dan disebut aksi akhiri hidup sendiri.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T16:43:41+07:00"
-    },
-    {
-      "id": "fad0864cc70a",
-      "title": "Istana Respons Isu Sudaryono Jadi Calon Menteri Pertanian",
-      "url": "https://www.cnnindonesia.com/nasional/20261218142932-32-1440497/istana-respons-isu-sudaryono-jadi-calon-menteri-pertanian",
-      "source": "cnnindonesia.com",
-      "summary": "Menteri Sekretaris Negara Prasetyo Hadi menanggapi isu Sudaryono sebagai calon Menteri Pertanian.",
-      "topics": [
-        "politik",
-        "teknologi"
-      ],
-      "published": "2026-12-18T16:36:43+07:00"
-    },
-    {
-      "id": "703a811bb1a3",
-      "title": "BEI Bekukan Perdagangan Supra Sekuritas Buntut Sanksi OJK",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218161122-92-1440560/bei-bekukan-perdagangan-supra-sekuritas-buntut-sanksi-ojk",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "BEI bekukan perdagangan PT Supra Sekuritas Indonesia akibat sanksi OJK terkait pelanggaran pasar modal. Pandu Sjahrir menegaskan kepemilikan minoritasnya.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T16:33:16+07:00"
-    },
-    {
-      "id": "f2a65766bd62",
-      "title": "Lembah Anai Tanah Datar Kembali Bisa Dilalui, Gerakkan Kehidupan Warga",
-      "url": "https://www.cnnindonesia.com/nasional/20261218160435-20-1440549/lembah-anai-tanah-datar-kembali-bisa-dilalui-gerakkan-kehidupan-warga",
-      "source": "cnnindonesia.com",
-      "summary": "Pemulihan Lembah Anai di Tanah Datar, Sumatera Barat, berhasil mengembalikan akses jalan dan normalisasi sungai, mendukung kehidupan sosial ekonomi masyarakat.",
-      "topics": [
-        "ekonomi",
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T16:27:05+07:00"
-    },
-    {
-      "id": "1eba4c753190",
-      "title": "FOTO: Kebakaran Pasar Porong Sidoarjo",
-      "url": "https://www.cnnindonesia.com/nasional/20261218132547-22-1440448/foto-kebakaran-pasar-porong-sidoarjo",
-      "source": "cnnindonesia.com",
-      "summary": "Kebakaran Pasar Porong, Sidoarjo, terjadi pada Kamis malam kemarin, menghanguskan 100 lapak milik 30 pedagang.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T16:20:51+07:00"
-    },
-    {
-      "id": "736b058cb89b",
-      "title": "Rupiah Gagah ke Rp18.413 per Dolar AS Akhir Pekan Ini",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218154428-78-1440539/rupiah-gagah-ke-rp18413-per-dolar-as-akhir-pekan-ini",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Analis menilai efisiensi anggaran Program Makan Bergizi Gratis (MBG) sebesar Rp20,35 triliun berpotensi jadi sentimen pendukung penguatan rupiah ke depan.",
-      "topics": [
-        "ekonomi",
-        "teknologi"
-      ],
-      "published": "2026-12-18T16:10:10+07:00"
-    },
-    {
-      "id": "a2c2593fb5e0",
-      "title": "Sidang 4 Tersangka Pembunuhan Silva Digelar 22 Desember di PN Surabaya",
-      "url": "https://www.cnnindonesia.com/nasional/20261218153239-12-1440524/sidang-4-tersangka-pembunuhan-silva-digelar-22-desember-di-pn-surabaya",
-      "source": "cnnindonesia.com",
-      "summary": "Persidangan empat tersangka kasus perundungan maut siswi SMAN 7 Malang, Silva Nur Intania, akan digelar di PN Surabaya pada 22 Desember.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T16:02:12+07:00"
-    },
-    {
-      "id": "c46ab59257b4",
-      "title": "Polisi Ungkap Kronologi Kematian Bos Showroom di Rumah Enji Baskoro",
-      "url": "https://www.cnnindonesia.com/nasional/20261218155113-12-1440544/polisi-ungkap-kronologi-kematian-bos-showroom-di-rumah-enji-baskoro",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi mengungkap kronologi kematian pengusaha Showroom berinisial S di rumah anak mantan Kapolri Bambang Hendarso Danuri, Hendri Baskoro Hendarso alias Enji.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T15:55:22+07:00"
-    },
-    {
-      "id": "94ef2726696f",
-      "title": "TKP Kematian Bos Showroom Mobil di Depok: Rumah Enji Baskoro",
-      "url": "https://www.cnnindonesia.com/nasional/20261218151152-12-1440512/tkp-kematian-bos-showroom-mobil-di-depok-rumah-enji-baskoro",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi menebut lokasi kematian pengusaha showroom mobil di Depok, merupakan rumah milik Enji Baskoro.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T15:25:38+07:00"
-    },
-    {
-      "id": "3268c908413b",
-      "title": "Fakta Baru Pengusaha Showroom Tewas di Depok, TKP Bukan Rumah Korban",
-      "url": "https://www.cnnindonesia.com/nasional/20261218150942-12-1440511/fakta-baru-pengusaha-showroom-tewas-di-depok-tkp-bukan-rumah-korban",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi ungkap fakta terbaru tentang tewasnya pengusaha showroom mobil inisial SS di Depok. Diduga mengakhiri hidup pakai senpi di rumah inisial E.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T15:21:16+07:00"
-    },
-    {
-      "id": "caf67bac8f93",
-      "title": "Polisi Temukan Residu Tembakan di Tangan Pengusaha Showroom Mobil",
-      "url": "https://www.cnnindonesia.com/nasional/20261218145917-12-1440509/polisi-temukan-residu-tembakan-di-tangan-pengusaha-showroom-mobil",
-      "source": "cnnindonesia.com",
-      "summary": "Polisi menemukan bekas jelaga di tangan pengusaha showroom mobil yang diduga bunuh diri di Depok. Penyelidikan melibatkan enam saksi untuk mengungkap kasus ini.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T15:20:22+07:00"
-    },
-    {
-      "id": "a62d7c064a9e",
-      "title": "Menko Pangan Percepat Budi Daya Ikan Tematik, 292 Lokasi di Jawa Barat",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218143214-97-1440499/menko-pangan-percepat-budi-daya-ikan-tematik-292-lokasi-di-jawa-barat",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Pemerintah alokasikan 292 lokasi Budi Daya Ikan Tematik di Jabar untuk 2026. Program ini untuk tingkatkan ketahanan pangan dan kesejahteraan pembudi daya ikan.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T15:12:14+07:00"
-    },
-    {
-      "id": "97a4a4ed64b1",
-      "title": "Cabai Merah Tembus Rp100 Ribu Jelang Nataru di Pasar Tangerang",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218132808-92-1440456/cabai-merah-tembus-rp100-ribu-jelang-nataru-di-pasar-tangerang",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Harga cabai merah keriting di Pasar Anyar, Tangerang, menembus Rp100 ribu per kilogram (kg) menjelang Natal 2026 dan Tahun Baru 2027 (Nataru).",
-      "topics": [
-        "ekonomi",
-        "teknologi"
-      ],
-      "published": "2026-12-18T15:10:49+07:00"
-    },
-    {
-      "id": "f391c663a8e0",
-      "title": "Polisi Sebut Pengusaha Showroom Tewas di Depok Pakai Senpi Sendiri",
-      "url": "https://www.cnnindonesia.com/nasional/20261218145447-12-1440507/polisi-sebut-pengusaha-showroom-tewas-di-depok-pakai-senpi-sendiri",
-      "source": "cnnindonesia.com",
-      "summary": "Pengusaha showroom mobil inisial SS ditemukan tewas diduga akhiri hidup dengan senjata api miliknya. Polisi masih menyelidiki asal usul senjata tersebut.",
-      "topics": [
-        "teknologi"
-      ],
-      "published": "2026-12-18T15:05:55+07:00"
-    },
-    {
-      "id": "33f8488a8cf1",
-      "title": "Kuasa Hukum Silmy Karim Sorot Saksi Cabut BAP di Sidang",
-      "url": "https://www.cnnindonesia.com/nasional/20261218145105-12-1440505/kuasa-hukum-silmy-karim-sorot-saksi-cabut-bap-di-sidang",
-      "source": "cnnindonesia.com",
-      "summary": "Tim kuasa hukum Silmy Karim soroti pencabutan BAP saksi Yusva Aditya. Pencabutan ini berdampak pada dakwaan dan fakta persidangan.",
-      "topics": [
-        "sosial"
-      ],
-      "published": "2026-12-18T15:01:08+07:00"
-    },
-    {
-      "id": "f538cee870e2",
-      "title": "Gempa Magnitudo 6.8 Guncang Sabu Raijua NTT, Tak Berpotensi Tsunami",
-      "url": "https://www.cnnindonesia.com/nasional/20261218145015-20-1440506/gempa-magnitudo-68-guncang-sabu-raijua-ntt-tak-berpotensi-tsunami",
-      "source": "cnnindonesia.com",
-      "summary": "Gempa magnitudo 6.8 mengguncang Sabu Raijua, NTT. Pusat gempa berada 102 km Barat Laut dengan kedalaman 98 km. Tidak berpotensi tsunami.",
-      "topics": [
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T14:55:11+07:00"
-    },
-    {
-      "id": "9bc59b9f33cb",
-      "title": "Polisi Periksa 6 Saksi Pengusaha Showroom Mobil Tewas di Depok",
-      "url": "https://www.cnnindonesia.com/nasional/20261218143534-12-1440501/polisi-periksa-6-saksi-pengusaha-showroom-mobil-tewas-di-depok",
-      "source": "cnnindonesia.com",
-      "summary": "Seorang pengusaha showroom mobil berinisial SS ditemukan tewas diduga bunuh diri di rumah milik inisial E di Depok. Motif masih diselidiki.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T14:51:22+07:00"
-    },
-    {
-      "id": "0a6aa5b28ade",
-      "title": "Pengusaha Rajut Bekasi Buka Ruang Berkarya Anak Tuli Jelang Hari Ibu",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218141812-625-1440495/pengusaha-rajut-bekasi-buka-ruang-berkarya-anak-tuli-jelang-hari-ibu",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "Pengusaha kerajinan rajut di Bekasi, Jeli, wariskan keterampilan kepada anak-anak tuli dan perempuan disabilitas, raih penghargaan atas dampak sosialnya.",
-      "topics": [
-        "ekonomi",
-        "teknologi",
-        "sosial"
-      ],
-      "published": "2026-12-18T14:46:13+07:00"
-    },
-    {
-      "id": "4210c66e352a",
-      "title": "OJK Respons soal 20 Emiten Cabut Massal dari BEI Sepanjang 2026",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261217193720-78-1440192/ojk-respons-soal-20-emiten-cabut-massal-dari-bei-sepanjang-2026",
-      "source": "cnnindonesia.com/ekonomi",
-      "summary": "OJK merespons keluarnya 20 emiten dari BEI, memperbolehkan voluntary delisting dan menyiapkan aturan baru untuk mendukung emiten yang ingin bertahan.",
-      "topics": [
-        "umum"
-      ],
-      "published": "2026-12-18T14:37:22+07:00"
     }
   ]
 }
